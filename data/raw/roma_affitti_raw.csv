@@ -1,0 +1,750 @@
+listing_id,title,price_eur,surface_raw,rooms_raw,bathrooms_raw,floor_raw,has_elevator,latitude,longitude,macrozone,microzone,listing_url
+133181518,"Trilocale via dei Fienili, Colosseo - Fori Imperiali, Roma",3200.0,100 m²,3,2,2,,41.8907,12.4834,Centro Storico,Colosseo - Fori Imperiali,https://www.immobiliare.it/annunci/133181518/
+124895401,"Trilocale via Firenze 39, Repubblica, Roma",3100.0,124 m²,3,2,"T, 4",True,41.9032,12.4934,"Termini, Repubblica",Repubblica,https://www.immobiliare.it/annunci/124895401/
+131285800,"Bilocale via Cola di Rienzo, Prati, Roma",1950.0,80 m²,2,1,5,True,41.9079,12.4648,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/131285800/
+118828949,"Quadrilocale via Basilio Puoti, 38, Monte Mario - Trionfale, Roma",1600.0,125 m²,4,2,2,True,41.9479,12.4231,"Trionfale, Monte Mario, Ottavia",Monte Mario - Trionfale,https://www.immobiliare.it/annunci/118828949/
+133790398,"Bilocale via di Santa Maria in Monticelli, Campo de' Fiori, Roma",2000.0,75 m²,2,1,1,True,41.8932,12.4742,Centro Storico,Campo de' Fiori,https://www.immobiliare.it/annunci/133790398/
+134614041,"Monolocale via Tommaso da Celano 15, Appio Latino, Roma",1150.0,25 m²,1,1,T,True,41.8705,12.5158,"Appio Latino, Colli Albani",Appio Latino,https://www.immobiliare.it/annunci/134614041/
+134268609,"Bilocale via Amsterdam, Torrino, Roma",1300.0,59 m²,2,1,2,True,41.8234,12.4498,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/134268609/
+134440231,"Quadrilocale via Illiria, San Giovanni, Roma",2750.0,160 m²,4,2,5,True,41.882,12.5028,"Re di Roma, San Giovanni",San Giovanni,https://www.immobiliare.it/annunci/134440231/
+133915197,"Bilocale via Giuseppe Benedetto Dusmet, Battistini - Primavalle, Roma",1000.0,50 m²,2,1,1,,41.9229,12.4184,"Battistini, Torrevecchia",Battistini - Primavalle,https://www.immobiliare.it/annunci/133915197/
+133241646,"Trilocale via della Cisterna, Trastevere, Roma",2900.0,140 m²,3,2,2,,41.8887,12.4713,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/133241646/
+134673985,"Bilocale via della Stelletta, Montecitorio, Roma",1400.0,55 m²,2,1,3,,41.9016,12.4756,Centro Storico,Montecitorio,https://www.immobiliare.it/annunci/134673985/
+133090076,"Appartamento via Paola Falconieri, Monteverde Nuovo, Roma",2450.0,199 m²,5,2,4,True,41.8761,12.4521,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Nuovo,https://www.immobiliare.it/annunci/133090076/
+122034484,"Quadrilocale via Di Sant'anselmo, Aventino, Roma",6000.0,185 m²,4,2,3,,41.8816,12.4799,"Aventino, San Saba, Caracalla",Aventino,https://www.immobiliare.it/annunci/122034484/
+133273858,"Bilocale via della Frezza, Piazza del Popolo, Roma",1900.0,40 m²,2,1,1,True,41.9069,12.4765,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/133273858/
+133340056,"Appartamento via di Santa Melania, Aventino, Roma",11000.0,538 m²,5+,3+,T,,41.8815,12.4805,"Aventino, San Saba, Caracalla",Aventino,https://www.immobiliare.it/annunci/133340056/
+127332985,"Quadrilocale vicolo degli Amatriciani, Piazza Navona, Roma",5500.0,120 m²,4,3,3,True,41.9011,12.4701,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/127332985/
+132646098,"Trilocale vicolo Savelli, Campo de' Fiori, Roma",3500.0,190 m²,3,2,2,True,41.8971,12.4705,Centro Storico,Campo de' Fiori,https://www.immobiliare.it/annunci/132646098/
+134054351,"Trilocale via Frattina, Spagna, Roma",4800.0,106 m²,3,2,3,True,41.9042,12.4812,Centro Storico,Spagna,https://www.immobiliare.it/annunci/134054351/
+132538484,"Trilocale via Padre Semeria, Garbatella, Roma",1500.0,100 m²,3,2,8,True,41.8651,12.4949,"Garbatella, Navigatori, Ostiense",Garbatella,https://www.immobiliare.it/annunci/132538484/
+134381259,"Bilocale via Francesco Schupfer, Baldo degli Ubaldi, Roma",1800.0,60 m²,2,1,1,True,41.9029,12.4322,"Gregorio VII, Baldo degli Ubaldi",Baldo degli Ubaldi,https://www.immobiliare.it/annunci/134381259/
+133735372,"Bilocale via Maria Adelaide, Piazza del Popolo, Roma",2300.0,76 m²,2,1,3,True,41.9104,12.4741,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/133735372/
+133595080,"Quadrilocale via Nepal, Eur, Roma",8000.0,300 m²,4,3,T,True,41.8232,12.4618,"Eur, Torrino, Tintoretto",Eur,https://www.immobiliare.it/annunci/133595080/
+134557969,"Trilocale via dei Balestrari, Campo de' Fiori, Roma",2100.0,80 m²,3,2,2,,41.895,12.4724,Centro Storico,Campo de' Fiori,https://www.immobiliare.it/annunci/134557969/
+133139926,"Trilocale via Candia, Cipro, Roma",1950.0,87 m²,3,1,3,True,41.908,12.4526,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Cipro,https://www.immobiliare.it/annunci/133139926/
+131440828,"Quadrilocale via Francesco Crispi, Spagna, Roma",3350.0,120 m²,4,2,2,,41.9052,12.4859,Centro Storico,Spagna,https://www.immobiliare.it/annunci/131440828/
+134020191,"Trilocale via Dario Niccodemi 53/55, Talenti - Monte Sacro, Roma",1800.0,112 m²,3,2,2,True,41.9543,12.5492,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/134020191/
+129577218,"Appartamento via Alessio Baldovinetti, Tintoretto, Roma",2100.0,163 m²,5,3,4,True,41.8318,12.4946,"Eur, Torrino, Tintoretto",Tintoretto,https://www.immobiliare.it/annunci/129577218/
+134333199,"Quadrilocale via Giacomo Carissimi, Parioli, Roma",4000.0,205 m²,4,2,2,True,41.9192,12.4917,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/134333199/
+134848235,"Quadrilocale via Panisperna, Monti, Roma",2400.0,120 m²,4,2,3,True,41.8965,12.491,Centro Storico,Monti,https://www.immobiliare.it/annunci/134848235/
+134018795,"Bilocale via Dario Niccodemi 53/55, Talenti - Monte Sacro, Roma",1271.0,55 m²,2,1,3,True,41.9543,12.5492,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/134018795/
+134019383,"Trilocale via Dario Niccodemi 53/55, Talenti - Monte Sacro, Roma",1613.0,89 m²,3,1,3,True,41.9543,12.5492,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/134019383/
+134019965,"Trilocale via Dario Niccodemi 53/55, Talenti - Monte Sacro, Roma",1782.0,101 m²,3,2,2,True,41.9543,12.5492,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/134019965/
+127709628,"Appartamento via Maria Cristina, Piazza del Popolo, Roma",10000.0,316 m²,5,3,3,True,41.9108,12.474,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/127709628/
+133552832,"Trilocale via della Mercede, Spagna, Roma",5000.0,130 m²,3,2,3,True,41.9034,12.4823,Centro Storico,Spagna,https://www.immobiliare.it/annunci/133552832/
+134268043,"Quadrilocale via del Moro, Trastevere, Roma",4000.0,155 m²,4,3,2,,41.891,12.4705,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134268043/
+134789161,"Trilocale via Dario Niccodemi 53/55, Talenti - Monte Sacro, Roma",1699.0,135 m²,3,1,6,True,41.9543,12.5492,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/134789161/
+134019367,"Bilocale via Dario Niccodemi 53/55, Talenti - Monte Sacro, Roma",1352.0,74 m²,2,1,2,True,41.9543,12.5492,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/134019367/
+134789237,"Trilocale via Dario Niccodemi 53/55, Talenti - Monte Sacro, Roma",1654.0,101 m²,3,2,4,True,41.9543,12.5492,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/134789237/
+124186435,"Bilocale corso Trieste, Trieste - Coppedè, Roma",2050.0,50 m²,2,1,6,True,41.9153,12.5071,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/124186435/
+134789197,"Bilocale via Dario Niccodemi 53/55, Talenti - Monte Sacro, Roma",1321.0,61 m²,2,1,4,True,41.9543,12.5492,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/134789197/
+134557125,"Bilocale via di Sant'Onofrio, Trastevere, Roma",1850.0,70 m²,2,1,2,True,41.8985,12.4623,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134557125/
+134640409,"Trilocale vicolo degli Amatriciani, Piazza Navona, Roma",2900.0,70 m²,3,2,3,True,41.9011,12.4701,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/134640409/
+133732752,"Bilocale via Maria Adelaide, Piazza del Popolo, Roma",2800.0,95 m²,2,1,2,True,41.9104,12.4741,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/133732752/
+133596666,"Bilocale via dei Cappellari, Campo de' Fiori, Roma",3000.0,50 m²,2,1,3,,41.8967,12.4699,Centro Storico,Campo de' Fiori,https://www.immobiliare.it/annunci/133596666/
+132160728,"Appartamento via della Croce, Spagna, Roma",3200.0,135 m²,5+,2,2,True,41.9062,12.4799,Centro Storico,Spagna,https://www.immobiliare.it/annunci/132160728/
+130990720,"Quadrilocale piazza Navona, Piazza Navona, Roma",5500.0,215 m²,4,2,T,True,41.9012,12.4722,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/130990720/
+132535498,"Trilocale via della Colonna Antonina, Montecitorio, Roma",3700.0,100 m²,3,2,4,True,41.9005,12.4792,Centro Storico,Montecitorio,https://www.immobiliare.it/annunci/132535498/
+132359460,"Appartamento piazza Margana, Largo Argentina, Roma",4200.0,160 m²,5+,3+,3,True,41.8942,12.4801,Centro Storico,Largo Argentina,https://www.immobiliare.it/annunci/132359460/
+132017790,"Appartamento via dei Coronari, Piazza Navona, Roma",25000.0,500 m²,5+,3+,1,True,41.9005,12.4701,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/132017790/
+127771146,"Appartamento via di Monserrato, Via Giulia, Roma",9500.0,350 m²,5+,3,3,True,41.8962,12.4692,Centro Storico,Via Giulia,https://www.immobiliare.it/annunci/127771146/
+133540244,"Trilocale Circonvallazione Clodia, Mazzini - Delle Vittorie, Roma",2300.0,101 m²,3,2,5,True,41.9212,12.4579,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/133540244/
+100621675,"Trilocale via Luigi Lilio 65, Tintoretto, Roma",1800.0,140 m²,3,2,7,True,41.8284,12.4838,"Eur, Torrino, Tintoretto",Tintoretto,https://www.immobiliare.it/annunci/100621675/
+134647209,"Bilocale Circonvallazione Gianicolense 148, Monteverde Nuovo, Roma",1300.0,62 m²,2,1,1,True,41.8704,12.4536,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Nuovo,https://www.immobiliare.it/annunci/134647209/
+133256054,"Bilocale Lungotevere della Vittoria, Mazzini - Delle Vittorie, Roma",1500.0,50 m²,2,1,T,True,41.9216,12.4644,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/133256054/
+129233536,"Appartamento piazza della Pigna, Pantheon, Roma",,256 m²,5,3+,5,True,41.8971,12.4781,Centro Storico,Pantheon,https://www.immobiliare.it/annunci/129233536/
+133250580,"Appartamento via Archimede, Euclide, Roma",10500.0,300 m²,5+,3+,4,True,41.9256,12.4791,"Parioli, Flaminio",Euclide,https://www.immobiliare.it/annunci/133250580/
+134386253,"Bilocale via della Farnesina 84, Vigna Clara - Vigna Stelluti, Roma",1500.0,50 m²,2,1,3,True,41.9406,12.462,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/134386253/
+128432590,"Bilocale via Carlo Alberto, Esquilino, Roma",1550.0,55 m²,2,1,R,,41.8963,12.5013,"Termini, Repubblica",Esquilino,https://www.immobiliare.it/annunci/128432590/
+134379657,"Bilocale via Pellegrino Matteucci, Ostiense, Roma",1500.0,79 m²,2,1,3,True,41.8719,12.4825,"Garbatella, Navigatori, Ostiense",Ostiense,https://www.immobiliare.it/annunci/134379657/
+90494653,"Trilocale via Famiano Nardini 35, Bologna, Roma",1200.0,75 m²,3,1,R,True,41.9186,12.5222,"Bologna, Policlinico",Bologna,https://www.immobiliare.it/annunci/90494653/
+76491610,"Appartamento viale di Villa Grazioli 20, Pinciano - Villa Ada, Roma",8500.0,450 m²,5+,3+,T,,41.9228,12.4985,"Parioli, Flaminio",Pinciano - Villa Ada,https://www.immobiliare.it/annunci/76491610/
+134947103,"Appartamento via Silla, Prati, Roma",2600.0,133 m²,5,2,4,True,41.9071,12.4601,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/134947103/
+130667022,"Appartamento via dei Coronari 1, Piazza Navona, Roma",25000.0,600 m²,5+,3+,1,True,41.9004,12.4725,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/130667022/
+131377366,"Appartamento corso di Francia 189, Vigna Clara - Vigna Stelluti, Roma",2300.0,160 m²,5,3,4,True,41.9437,12.4693,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/131377366/
+130692424,"Bilocale via Calalzo 62, Cortina d'Ampezzo, Roma",1600.0,80 m²,2,1,1,True,41.9506,12.4407,"Camilluccia, Cortina d'Ampezzo",Cortina d'Ampezzo,https://www.immobiliare.it/annunci/130692424/
+130463444,"Trilocale via Aniene, Pinciano - Villa Ada, Roma",2800.0,95 m²,3,3,5,True,41.9117,12.497,"Parioli, Flaminio",Pinciano - Villa Ada,https://www.immobiliare.it/annunci/130463444/
+133893709,"Monolocale via Suor Celestina Donati, Battistini - Primavalle, Roma",900.0,35 m²,1,1,R,,41.9214,12.4214,"Battistini, Torrevecchia",Battistini - Primavalle,https://www.immobiliare.it/annunci/133893709/
+128317298,"Bilocale via Aniene, Pinciano - Villa Ada, Roma",4000.0,60 m²,2,2,6,True,41.9117,12.497,"Parioli, Flaminio",Pinciano - Villa Ada,https://www.immobiliare.it/annunci/128317298/
+134383483,"Monolocale via Cornelio Celso 3, Policlinico, Roma",2300.0,50 m²,1,1,T,True,41.9116,12.5097,"Bologna, Policlinico",Policlinico,https://www.immobiliare.it/annunci/134383483/
+128777584,"Quadrilocale piazza Stefano Jacini, Vigna Clara - Vigna Stelluti, Roma",5000.0,190 m²,4,2,8,True,41.9494,12.4656,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/128777584/
+127027749,"Bilocale piazza Pitagora, Parioli, Roma",2800.0,80 m²,2,2,3,True,41.922,12.4903,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/127027749/
+133727356,"Quadrilocale Lungotevere dei Mellini 51, Prati, Roma",8500.0,180 m²,4,2,4,True,41.9088,12.4718,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/133727356/
+130233782,"Appartamento via Gian Domenico Romagnosi, Flaminio, Roma",10900.0,221 m²,5+,3,5 - 6,True,41.9123,12.4738,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/130233782/
+134130887,"Trilocale piazza dei Giureconsulti, Aurelio - Val Cannuta, Roma",1350.0,108 m²,3,1,3,True,41.9005,12.4265,"Aurelio, Boccea",Aurelio - Val Cannuta,https://www.immobiliare.it/annunci/134130887/
+130921180,"Appartamento via Emanuele Gianturco 11, Flaminio, Roma",3900.0,185 m²,5,3,2,True,41.9148,12.4736,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/130921180/
+129950804,"Quadrilocale via dei Faggella 30, Aurelio - Val Cannuta, Roma",2500.0,186 m²,4,3,2,True,41.8909,12.4088,"Aurelio, Boccea",Aurelio - Val Cannuta,https://www.immobiliare.it/annunci/129950804/
+132235936,"Bilocale via degli Strauss 98, Infernetto, Roma",740.0,50 m²,2,1,5,True,41.7517,12.3724,"Axa, Casal Palocco, Infernetto",Infernetto,https://www.immobiliare.it/annunci/132235936/
+132462818,"Bilocale via Guido Reni, Flaminio, Roma",1450.0,76 m²,2,1,3,True,41.9273,12.4626,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/132462818/
+129786928,"Bilocale via Bruno Maderna 23, Infernetto, Roma",700.0,50 m²,2,1,1,True,41.7483,12.3755,"Axa, Casal Palocco, Infernetto",Infernetto,https://www.immobiliare.it/annunci/129786928/
+134919361,"Quadrilocale via Firmico Materno 8, Balduina, Roma",1817.0,140 m²,4,2,4,True,41.9152,12.4367,"Balduina, Medaglie d'Oro",Balduina,https://www.immobiliare.it/annunci/134919361/
+134335223,"Appartamento viale Giulio Cesare 128, Prati, Roma",3800.0,140 m²,5+,2,3,True,41.909,12.4557,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/134335223/
+133500362,"Appartamento via Gian Giacomo Porro, Parioli, Roma",3500.0,206 m²,5+,3,5,True,41.9294,12.4891,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/133500362/
+122077552,"Trilocale via Mar della Cina, Torrino, Roma",2800.0,150 m²,3,2,"T, 5",True,41.8112,12.4358,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/122077552/
+130515118,"Bilocale via Donatello, Flaminio, Roma",1300.0,54 m²,2,1,3,True,41.9245,12.4682,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/130515118/
+132112236,"Monolocale via Rasella, Barberini, Roma",1050.0,35 m²,1,1,2,True,41.9025,12.4878,Centro Storico,Barberini,https://www.immobiliare.it/annunci/132112236/
+133623434,"Quadrilocale via Ruggero Fauro, Parioli, Roma",5000.0,165 m²,4,3,T,True,41.9282,12.4875,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/133623434/
+81721462,"Quadrilocale Borgo Pio, Borgo, Roma",2300.0,95 m²,4,2,2,True,41.9039,12.4582,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Borgo,https://www.immobiliare.it/annunci/81721462/
+111918111,"Bilocale via dei Furi 10, Quadraro, Roma",990.0,40 m²,2,1,4,,41.8628,12.5483,"Cinecittà, Quadraro",Quadraro,https://www.immobiliare.it/annunci/111918111/
+100650783,"Monolocale via Urbano Rattazzi 65, Esquilino, Roma",790.0,25 m²,1,1,2,True,41.8982,12.5039,"Termini, Repubblica",Esquilino,https://www.immobiliare.it/annunci/100650783/
+132255046,"Appartamento via di San Pancrazio 9, Monteverde Vecchio, Roma",2900.0,169 m²,5,3,"S, 1",True,41.8877,12.4594,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Vecchio,https://www.immobiliare.it/annunci/132255046/
+134858783,"Trilocale via Vallombrosa, Cortina d'Ampezzo, Roma",1270.0,69 m²,3,1,4,True,41.9501,12.4431,"Camilluccia, Cortina d'Ampezzo",Cortina d'Ampezzo,https://www.immobiliare.it/annunci/134858783/
+133689228,"Appartamento via Bartolomeo Ammannati, Parioli, Roma",,289 m²,5,3+,3,True,41.9206,12.4757,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/133689228/
+132489452,"Trilocale via Clarice Marescotti, Colli Portuensi - Casaletto, Roma",1500.0,145 m²,3,1,4,True,41.8645,12.4473,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Colli Portuensi - Casaletto,https://www.immobiliare.it/annunci/132489452/
+134343167,"Trilocale via Portogruaro, Villa Fiorelli, Roma",1500.0,85 m²,3,1,6,True,41.8808,12.523,"Re di Roma, San Giovanni",Villa Fiorelli,https://www.immobiliare.it/annunci/134343167/
+134811521,"Quadrilocale via Teodoro Valfrè 11, Gregorio VII - Piccolomini, Roma",1800.0,150 m²,4,2,4,True,41.894,12.4383,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/134811521/
+134936655,"Trilocale via Lorenzo Bonincontri, Ardeatino - Montagnola, Roma",1300.0,93 m²,3,1,1,True,41.8544,12.506,"Appia Pignatelli, Ardeatino, Montagnola",Ardeatino - Montagnola,https://www.immobiliare.it/annunci/134936655/
+133418104,"Trilocale via del Pantheon, Pantheon, Roma",4500.0,130 m²,3,2,3,True,41.8998,12.4768,Centro Storico,Pantheon,https://www.immobiliare.it/annunci/133418104/
+112886451,"Trilocale via Domenico De Dominicis 42, Casal Bertone, Roma",1800.0,109 m²,3,2,7,True,41.9022,12.5358,"Pigneto, San Lorenzo, Casal Bertone",Casal Bertone,https://www.immobiliare.it/annunci/112886451/
+134862401,"Bilocale via dei Sabelli, San Lorenzo, Roma",900.0,40 m²,2,1,T,,41.8976,12.5165,"Pigneto, San Lorenzo, Casal Bertone",San Lorenzo,https://www.immobiliare.it/annunci/134862401/
+130606038,"Trilocale via dei Vecchiarelli, Piazza Navona, Roma",5000.0,153 m²,3,2,1,True,41.9008,12.4682,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/130606038/
+134730205,"Bilocale via dei Coronari 44, Piazza Navona, Roma",3000.0,80 m²,2,1,3,,41.9004,12.4702,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/134730205/
+132907094,"Quadrilocale via del Pantheon, Pantheon, Roma",5200.0,150 m²,4,2,4,True,41.8998,12.4768,Centro Storico,Pantheon,https://www.immobiliare.it/annunci/132907094/
+126469659,"Monolocale via Piave, Sallustiano, Roma",2490.0,49 m²,1,1,,,41.9098,12.4982,Centro Storico,Sallustiano,https://www.immobiliare.it/annunci/126469659/
+134598121,"Bilocale ottimo stato, secondo piano, Gregorio VII - Piccolomini, Roma",1300.0,49 m²,2,1,2,,41.8958,12.4352,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/134598121/
+134382959,"Bilocale via Vincenzo Renieri 15, Tintoretto, Roma",1300.0,80 m²,2,2,6,True,41.8281,12.4866,"Eur, Torrino, Tintoretto",Tintoretto,https://www.immobiliare.it/annunci/134382959/
+134383215,"Bilocale via degli Zingari, Monti, Roma",1600.0,66 m²,2,1,Su più livelli,,41.8951,12.4915,Centro Storico,Monti,https://www.immobiliare.it/annunci/134383215/
+134505981,"Bilocale via di San Gallicano, Trastevere, Roma",1500.0,58 m²,2,1,T,,41.8887,12.473,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134505981/
+134448041,"Bilocale via Appennini 33, Trieste - Coppedè, Roma",2000.0,53 m²,2,1,T,True,41.918,12.5092,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/134448041/
+133883720,"Appartamento via Montevideo, Pinciano - Villa Ada, Roma",3000.0,173 m²,5,2,2,True,41.9224,12.4964,"Parioli, Flaminio",Pinciano - Villa Ada,https://www.immobiliare.it/annunci/133883720/
+134373347,"Trilocale viale Alessandro Manzoni 13, Esquilino, Roma",1500.0,110 m²,3,1,5,True,41.8901,12.506,"Termini, Repubblica",Esquilino,https://www.immobiliare.it/annunci/134373347/
+127114125,"Appartamento piazza del Popolo, Piazza del Popolo, Roma",10000.0,320 m²,5+,3+,3,True,41.9109,12.4746,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/127114125/
+109038393,"Appartamento via Boncompagni, Sallustiano, Roma",3600.0,174 m²,5,2,1,True,41.9083,12.4934,Centro Storico,Sallustiano,https://www.immobiliare.it/annunci/109038393/
+133010982,"Trilocale via Raffaele Battistini 32, Colli Portuensi - Casaletto, Roma",1500.0,110 m²,3,2,T,True,41.8655,12.4465,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Colli Portuensi - Casaletto,https://www.immobiliare.it/annunci/133010982/
+134813501,"Bilocale via Giuseppe D'Avarna, 21, Colli Portuensi - Casaletto, Roma",960.0,70 m²,2,1,2,True,41.8565,12.4441,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Colli Portuensi - Casaletto,https://www.immobiliare.it/annunci/134813501/
+132858916,"Quadrilocale viale Europa 55, Eur, Roma",3500.0,145 m²,4,2,5,True,41.8325,12.4639,"Eur, Torrino, Tintoretto",Eur,https://www.immobiliare.it/annunci/132858916/
+134335491,"Bilocale via Teresa De Gubernatis Mannucci 15, Monte Mario - Trionfale, Roma",900.0,50 m²,2,1,3,True,41.9392,12.427,"Trionfale, Monte Mario, Ottavia",Monte Mario - Trionfale,https://www.immobiliare.it/annunci/134335491/
+76056008,"Appartamento via Nemea 21, Vigna Clara - Vigna Stelluti, Roma",4200.0,288 m²,5+,3,3,True,41.9472,12.4604,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/76056008/
+119298987,"Appartamento piazza Rondanini 31, Pantheon, Roma",6500.0,200 m²,5,3,2,,41.9,12.4759,Centro Storico,Pantheon,https://www.immobiliare.it/annunci/119298987/
+134568011,"Appartamento via Pietro Antonio Micheli, Euclide, Roma",3500.0,240 m²,5+,3+,1,True,41.9238,12.4823,"Parioli, Flaminio",Euclide,https://www.immobiliare.it/annunci/134568011/
+133687996,"Appartamento piazza Stefano Jacini, Vigna Clara - Vigna Stelluti, Roma",5500.0,250 m²,5+,3,7,True,41.9494,12.4656,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/133687996/
+133233788,"Appartamento via di Villa Albani, Salario - Porta Pia, Roma",6500.0,220 m²,5+,3+,3,,41.9139,12.4996,"Salario, Trieste",Salario - Porta Pia,https://www.immobiliare.it/annunci/133233788/
+134502153,"Quadrilocale via Santa Giovanna Elisabetta 18, Cassia - San Godenzo, Roma",2000.0,146 m²,4,2,3,True,41.959,12.4561,"Cassia, San Godenzo, Grottarossa",Cassia - San Godenzo,https://www.immobiliare.it/annunci/134502153/
+134502251,"Quadrilocale via Cassia 605, Cassia - San Godenzo, Roma",2600.0,130 m²,4,2,1,True,41.9625,12.4484,"Cassia, San Godenzo, Grottarossa",Cassia - San Godenzo,https://www.immobiliare.it/annunci/134502251/
+113226837,"Appartamento via di Propaganda 9, Spagna, Roma",12000.0,321 m²,5+,3+,2,True,41.9038,12.4833,Centro Storico,Spagna,https://www.immobiliare.it/annunci/113226837/
+133557898,"Appartamento via Marostica 30, Fleming, Roma",2400.0,134 m²,5,2,3,True,41.9488,12.4767,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Fleming,https://www.immobiliare.it/annunci/133557898/
+134692955,"Trilocale viale Libia, 138, Africano - Villa Chigi, Roma",1100.0,17 m²,3,2,1,True,41.9314,12.5189,"Salario, Trieste",Africano - Villa Chigi,https://www.immobiliare.it/annunci/134692955/
+134442601,"Quadrilocale viale Tiziano, Villaggio Olimpico, Roma",2200.0,100 m²,4,2,2,True,41.9337,12.4681,"Parioli, Flaminio",Villaggio Olimpico,https://www.immobiliare.it/annunci/134442601/
+134806789,"Trilocale viale Libia, 138, Africano - Villa Chigi, Roma",900.0,20 m²,3,2,1,True,41.9314,12.5189,"Salario, Trieste",Africano - Villa Chigi,https://www.immobiliare.it/annunci/134806789/
+50400543,"Trilocale via Giovanni Pierluigi da Palestrina, Prati, Roma",2600.0,130 m²,3,2,5,True,41.9063,12.4714,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/50400543/
+64305748,"Monolocale via della Pisana 1036, Pisana - Bravetta, Roma",850.0,48 m²,1,1,T,,41.8537,12.3851,"Casetta Mattei, Pisana, Bravetta",Pisana - Bravetta,https://www.immobiliare.it/annunci/64305748/
+133259112,"Bilocale viale Guglielmo Marconi 437, San Paolo, Roma",1200.0,86 m²,2,1,T,True,41.8561,12.4717,"Marconi, San Paolo",San Paolo,https://www.immobiliare.it/annunci/133259112/
+134826855,"Bilocale via del Vantaggio 43, Piazza del Popolo, Roma",1700.0,47 m²,2,1,2,True,41.9086,12.4764,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/134826855/
+130691354,"Appartamento via del Pantheon 43, Pantheon, Roma",7000.0,252 m²,5+,3+,2 - 3,True,41.8997,12.4768,Centro Storico,Pantheon,https://www.immobiliare.it/annunci/130691354/
+134500753,"Quadrilocale via Guido Reni 22, Flaminio, Roma",2000.0,115 m²,4,2,2,True,41.9278,12.4646,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/134500753/
+133517282,"Appartamento via Flaminia 388, Flaminio, Roma",3600.0,186 m²,5+,2,3,True,41.9326,12.4676,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/133517282/
+133542208,"Bilocale via della Lupa, Montecitorio, Roma",1800.0,50 m²,2,1,2,,41.9034,12.4766,Centro Storico,Montecitorio,https://www.immobiliare.it/annunci/133542208/
+133286174,"Quadrilocale via Aterno, Trieste - Coppedè, Roma",3950.0,175 m²,4,3,6,True,41.9192,12.5031,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/133286174/
+132417566,"Trilocale Lungotevere Flaminio 30, Flaminio, Roma",3500.0,142 m²,3,2,3,True,41.9218,12.4705,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/132417566/
+134129201,"Appartamento via Cassia, Tomba di Nerone, Roma",5000.0,269 m²,5+,3+,1,True,41.9678,12.4387,"Cassia, San Godenzo, Grottarossa",Tomba di Nerone,https://www.immobiliare.it/annunci/134129201/
+134260281,"Monolocale via Federico Sclopis, San Giovanni, Roma",1000.0,47 m²,1,1,T,True,41.8881,12.5108,"Re di Roma, San Giovanni",San Giovanni,https://www.immobiliare.it/annunci/134260281/
+133139466,"Bilocale salita di San Nicola da Tolentino, Barberini, Roma",2300.0,60 m²,2,1,6,True,41.9043,12.4918,Centro Storico,Barberini,https://www.immobiliare.it/annunci/133139466/
+134473981,"Bilocale via Ferento, Re di Roma, Roma",1300.0,65 m²,2,1,3,True,41.8799,12.5119,"Re di Roma, San Giovanni",Re di Roma,https://www.immobiliare.it/annunci/134473981/
+134371715,"Appartamento via dei Coronari, Piazza Navona, Roma",25000.0,630 m²,5+,3+,2,True,41.9005,12.4701,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/134371715/
+134467849,"Quadrilocale via Di Parione, Piazza Navona, Roma",5500.0,180 m²,4,3,1,True,41.8983,12.4708,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/134467849/
+134867687,"Appartamento via Cardinal de Luca, Flaminio, Roma",4500.0,188 m²,5,3,1,True,41.9172,12.4727,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/134867687/
+134778095,"Trilocale via in Caterina 83, Via Giulia, Roma",3600.0,124 m²,3,2,2,True,41.8952,12.4694,Centro Storico,Via Giulia,https://www.immobiliare.it/annunci/134778095/
+101081889,"Trilocale via Marino Ghetaldi, Cecchignola - Giuliano Dalmata, Roma",1700.0,126 m²,3,2,"S, 4",True,41.8178,12.4901,"Cecchignola, Fonte Meravigliosa",Cecchignola - Giuliano Dalmata,https://www.immobiliare.it/annunci/101081889/
+133913801,"Quadrilocale via Costantino Morin, Mazzini - Delle Vittorie, Roma",4500.0,110 m²,4,2,3,True,41.9124,12.4555,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/133913801/
+134470685,"Trilocale via Carlo Mirabello, Mazzini - Delle Vittorie, Roma",1900.0,90 m²,3,1,2,True,41.9168,12.4569,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/134470685/
+133705658,"Appartamento via Francesco Ferrara, 33, Vigna Clara - Vigna Stelluti, Roma",2800.0,175 m²,5+,3,3,True,41.95,12.4674,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/133705658/
+129864364,"Trilocale via Niccolò L'Alunno, Flaminio, Roma",2800.0,100 m²,3,1,2,True,41.9329,12.4663,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/129864364/
+133652390,"Trilocale via Plinio, Prati, Roma",2600.0,100 m²,3,1,7,True,41.9075,12.467,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/133652390/
+133913723,"Quadrilocale ottimo stato, secondo piano, Salario - Porta Pia, Roma",4000.0,144 m²,4,2,2,True,41.9122,12.5029,"Salario, Trieste",Salario - Porta Pia,https://www.immobiliare.it/annunci/133913723/
+129414096,"Trilocale via della Bufalotta 663, Porta di Roma, Roma",1200.0,75 m²,3,1,1,,41.9645,12.5462,"Porta di Roma, Casal Boccone",Porta di Roma,https://www.immobiliare.it/annunci/129414096/
+134963585,"Monolocale via Vitellia, Monteverde Vecchio, Roma",800.0,70 m²,1,1,R,,41.8801,12.4484,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Vecchio,https://www.immobiliare.it/annunci/134963585/
+134530887,"Monolocale viale Bruno Buozzi, Euclide, Roma",1000.0,36 m²,1,1,3,True,41.9214,12.4816,"Parioli, Flaminio",Euclide,https://www.immobiliare.it/annunci/134530887/
+133412600,"Trilocale via Di Parione, Piazza Navona, Roma",2600.0,95 m²,3,2,1,True,41.8985,12.4708,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/133412600/
+131521742,"Quadrilocale via Portuense, Parco de' Medici - Muratella, Roma",1500.0,90 m²,4,2,1,,41.8434,12.3915,"Magliana, Trullo, Parco de' Medici",Parco de' Medici - Muratella,https://www.immobiliare.it/annunci/131521742/
+134795411,"Quadrilocale via Giuseppe Garibaldi 62, Trastevere, Roma",2400.0,95 m²,4,2,1,,41.8912,12.4667,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134795411/
+134903815,"Bilocale viale Pinturicchio, Flaminio, Roma",1600.0,60 m²,2,1,10,True,41.9279,12.4624,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/134903815/
+134630093,"Bilocale via Rimini, Re di Roma, Roma",1500.0,60 m²,2,1,5,True,41.8845,12.5123,"Re di Roma, San Giovanni",Re di Roma,https://www.immobiliare.it/annunci/134630093/
+128693422,"Bilocale via dei Sabelli, San Lorenzo, Roma",1450.0,70 m²,2,1,T,,41.8976,12.5165,"Pigneto, San Lorenzo, Casal Bertone",San Lorenzo,https://www.immobiliare.it/annunci/128693422/
+132511030,"Trilocale corso del Rinascimento, Piazza Navona, Roma",2200.0,70 m²,3,1,2,True,41.8984,12.4739,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/132511030/
+129941206,"Trilocale via Luca Signorelli, Flaminio, Roma",2350.0,90 m²,3,2,7,True,41.9255,12.4633,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/129941206/
+132506628,"Trilocale vicolo del Cinque, Trastevere, Roma",1800.0,75 m²,3,1,3,,41.8909,12.4695,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/132506628/
+134914191,"Bilocale via Goffredo Mameli 40, Trastevere, Roma",1500.0,60 m²,2,1,T,,41.8873,12.468,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134914191/
+124495239,"Bilocale corso Trieste 130, Trieste - Coppedè, Roma",1780.0,67 m²,2,1,4,True,41.9215,12.5108,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/124495239/
+134510171,"Bilocale via Girolamo Dandini, San Saba - Caracalla, Roma",1500.0,50 m²,2,1,T,,41.8745,12.4876,"Aventino, San Saba, Caracalla",San Saba - Caracalla,https://www.immobiliare.it/annunci/134510171/
+133250308,"Bilocale via di Villa Pepoli, San Saba - Caracalla, Roma",3300.0,65 m²,2,2,1,True,41.8779,12.4899,"Aventino, San Saba, Caracalla",San Saba - Caracalla,https://www.immobiliare.it/annunci/133250308/
+134869271,"Bilocale buono stato, quarto piano, Villaggio Olimpico, Roma",1350.0,59 m²,2,1,4,True,41.9309,12.4713,"Parioli, Flaminio",Villaggio Olimpico,https://www.immobiliare.it/annunci/134869271/
+134955947,"Bilocale via Cogoleto, Torrevecchia, Roma",1300.0,75 m²,2,1,2,True,41.9268,12.423,"Battistini, Torrevecchia",Torrevecchia,https://www.immobiliare.it/annunci/134955947/
+133598148,"Bilocale via Piave, Sallustiano, Roma",1550.0,60 m²,2,1,5,True,41.909,12.4984,Centro Storico,Sallustiano,https://www.immobiliare.it/annunci/133598148/
+133174316,"Trilocale piazza dei Satiri, Campo de' Fiori, Roma",2470.0,95 m²,3,1,2,,41.8951,12.4741,Centro Storico,Campo de' Fiori,https://www.immobiliare.it/annunci/133174316/
+129011062,"Bilocale via Arbia, Africano - Villa Chigi, Roma",1500.0,55 m²,2,,T,,41.9265,12.5079,"Salario, Trieste",Africano - Villa Chigi,https://www.immobiliare.it/annunci/129011062/
+134459263,"Monolocale via dei Carafa 164, Casetta Mattei - Corviale, Roma",770.0,26 m²,1,1,T,,41.8637,12.4195,"Casetta Mattei, Pisana, Bravetta",Casetta Mattei - Corviale,https://www.immobiliare.it/annunci/134459263/
+133804080,"Quadrilocale via Val Seriana, Città Giardino, Roma",1800.0,80 m²,4,2,4,True,41.937,12.5294,"Talenti, Monte Sacro, Nuovo Salario",Città Giardino,https://www.immobiliare.it/annunci/133804080/
+129120706,"Appartamento via Angelo Poliziano, Colle Oppio, Roma",1450.0,80 m²,,,2,,41.8916,12.5005,Centro Storico,Colle Oppio,https://www.immobiliare.it/annunci/129120706/
+134598327,"Appartamento via Colfelice, Colli Albani, Roma",1350.0,85 m²,,,2,,41.8694,12.5315,"Appio Latino, Colli Albani",Colli Albani,https://www.immobiliare.it/annunci/134598327/
+133502916,"Appartamento piazza Camillo Finocchiaro Aprile, Appio Latino, Roma",1000.0,50 m²,,,4,,41.8765,12.52,"Appio Latino, Colli Albani",Appio Latino,https://www.immobiliare.it/annunci/133502916/
+134526725,"Trilocale piazza Ledro, Trieste - Coppedè, Roma",2100.0,95 m²,3,2,2,True,41.9233,12.5106,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/134526725/
+131246098,"Appartamento via 20 Settembre 1, Barberini, Roma",9000.0,204 m²,5+,3,3,True,41.9021,12.4907,Centro Storico,Barberini,https://www.immobiliare.it/annunci/131246098/
+133342080,"Appartamento Lungotevere dei Mellini 51, Prati, Roma",8500.0,180 m²,5,2,4,True,41.9088,12.4718,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/133342080/
+133760732,"Appartamento via Teodosio Macrobio 19, Balduina, Roma",2000.0,135 m²,5,2,T,True,41.923,12.4426,"Balduina, Medaglie d'Oro",Balduina,https://www.immobiliare.it/annunci/133760732/
+133098684,"Bilocale Lungotevere Testaccio, Testaccio, Roma",1600.0,60 m²,2,1,2,,41.88,12.472,"Testaccio, Trastevere",Testaccio,https://www.immobiliare.it/annunci/133098684/
+128028738,"Appartamento via Brenta 13, Trieste - Coppedè, Roma",4000.0,140 m²,5,2,1,,41.9184,12.503,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/128028738/
+134913493,"Bilocale via Pablo Neruda 46, Ardeatino - Montagnola, Roma",1150.0,60 m²,2,1,3,True,41.8399,12.4963,"Appia Pignatelli, Ardeatino, Montagnola",Ardeatino - Montagnola,https://www.immobiliare.it/annunci/134913493/
+133820742,"Quadrilocale via Pietro Ottoboni, Casal Bruciato, Roma",1350.0,115 m²,4,1,2,True,41.907,12.5399,"Monti Tiburtini, Pietralata",Casal Bruciato,https://www.immobiliare.it/annunci/133820742/
+132438242,"Trilocale via delle Convertite 5, Spagna, Roma",2050.0,70 m²,3,1,5,True,41.9026,12.48,Centro Storico,Spagna,https://www.immobiliare.it/annunci/132438242/
+133249898,"Trilocale Porta Metronia, Colosseo - Fori Imperiali, Roma",2300.0,105 m²,3,2,3,True,41.8823,12.4981,Centro Storico,Colosseo - Fori Imperiali,https://www.immobiliare.it/annunci/133249898/
+133889986,"Bilocale via Tancredi Cartella, Casal Bruciato, Roma",820.0,50 m²,2,1,1,,41.9065,12.5382,"Monti Tiburtini, Pietralata",Casal Bruciato,https://www.immobiliare.it/annunci/133889986/
+117297817,"Quadrilocale via Cicerone, Prati, Roma",4500.0,144 m²,4,3,7,,41.9072,12.4687,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/117297817/
+132363338,"Appartamento piazza Camillo Finocchiaro Aprile, Appio Latino, Roma",700.0,45 m²,,,3,,41.8765,12.52,"Appio Latino, Colli Albani",Appio Latino,https://www.immobiliare.it/annunci/132363338/
+134345925,"Appartamento via Nicolò Piccolomini, Gregorio VII - Piccolomini, Roma",6000.0,330 m²,5+,3+,3,True,41.8903,12.4414,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/134345925/
+133145940,"Trilocale via Cerenzia 47, Appio Claudio - Statuario, Roma",1300.0,100 m²,3,2,3,True,41.8331,12.5625,"Appio Claudio, Capannelle",Appio Claudio - Statuario,https://www.immobiliare.it/annunci/133145940/
+129664598,"Trilocale Lungotevere dei Mellini 44, Prati, Roma",2500.0,92 m²,3,1,"S, 2",True,41.9083,12.4722,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/129664598/
+130490792,"Trilocale via dell'Orso, Piazza Navona, Roma",2100.0,60 m²,3,1,1,,41.9018,12.4732,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/130490792/
+134046773,"Quadrilocale via Margutta, Piazza del Popolo, Roma",4800.0,93 m²,4,2,T,,41.9093,12.4788,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/134046773/
+132339498,"Bilocale via del Boschetto 8, Monti, Roma",2200.0,64 m²,2,1,5,True,41.8968,12.4904,Centro Storico,Monti,https://www.immobiliare.it/annunci/132339498/
+104822629,"Bilocale via Giulia 183, Via Giulia, Roma",2500.0,90 m²,2,1,T,,41.8945,12.4698,Centro Storico,Via Giulia,https://www.immobiliare.it/annunci/104822629/
+117452697,"Bilocale via Margutta 121, Piazza del Popolo, Roma",4600.0,70 m²,2,2,2,True,41.9094,12.478,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/117452697/
+115977075,"Bilocale via Abano Terme, Camilluccia - Farnesina, Roma",1170.0,50 m²,2,1,T,True,41.9389,12.438,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/115977075/
+134937741,"Appartamento via San Marino, Trieste - Coppedè, Roma",4700.0,230 m²,5+,3,2,True,41.9216,12.512,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/134937741/
+133808920,"Trilocale Borgo Vittorio, Borgo, Roma",2100.0,60 m²,3,1,3,True,41.9043,12.4603,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Borgo,https://www.immobiliare.it/annunci/133808920/
+134503947,"Appartamento via Cassia, Cassia - San Godenzo, Roma",3200.0,200 m²,5+,3,2,True,41.9601,12.4522,"Cassia, San Godenzo, Grottarossa",Cassia - San Godenzo,https://www.immobiliare.it/annunci/134503947/
+133190856,"Appartamento via Cassia, Cassia - San Godenzo, Roma",3350.0,210 m²,5+,3,1,True,41.9612,12.4507,"Cassia, San Godenzo, Grottarossa",Cassia - San Godenzo,https://www.immobiliare.it/annunci/133190856/
+127706286,"Trilocale piazza del Parlamento, Montecitorio, Roma",2800.0,95 m²,3,2,5,True,41.9024,12.4785,Centro Storico,Montecitorio,https://www.immobiliare.it/annunci/127706286/
+132939756,"Bilocale via San Damaso 49, Gregorio VII - Piccolomini, Roma",1800.0,45 m²,2,1,4,True,41.8929,12.4434,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/132939756/
+128431894,"Appartamento via dei Due Ponti 225, Tomba di Nerone, Roma",2750.0,142 m²,5+,3,"S, T, 1",,41.966,12.4506,"Cassia, San Godenzo, Grottarossa",Tomba di Nerone,https://www.immobiliare.it/annunci/128431894/
+77168868,"Trilocale via Manlio Torquato, Furio Camillo, Roma",3200.0,82 m²,3,1,4,True,41.8728,12.5292,"Appio Latino, Colli Albani",Furio Camillo,https://www.immobiliare.it/annunci/77168868/
+116809145,"Trilocale via Manlio Torquato, Furio Camillo, Roma",3200.0,82 m²,3,1,4,True,41.8728,12.5292,"Appio Latino, Colli Albani",Furio Camillo,https://www.immobiliare.it/annunci/116809145/
+133517674,"Trilocale via dei Ramni, San Lorenzo, Roma",1500.0,65 m²,3,1,1,True,41.8996,12.5118,"Pigneto, San Lorenzo, Casal Bertone",San Lorenzo,https://www.immobiliare.it/annunci/133517674/
+132665598,"Appartamento via Monte Zebio, 19, Mazzini - Delle Vittorie, Roma",4500.0,200 m²,5+,2,3,True,41.9177,12.4643,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/132665598/
+133502896,"Bilocale via Sistina, Spagna, Roma",1550.0,65 m²,2,1,3,,41.9041,12.487,Centro Storico,Spagna,https://www.immobiliare.it/annunci/133502896/
+129178678,"Quadrilocale via Adige 34, Trieste - Coppedè, Roma",2200.0,100 m²,4,1,2,True,41.9206,12.5046,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/129178678/
+134376263,"Trilocale via Di Villa Sacchetti, Parioli, Roma",3000.0,121 m²,3,2,3,True,41.9202,12.4847,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/134376263/
+132362678,"Bilocale via Federico Sclopis 3, San Giovanni, Roma",1600.0,83 m²,2,1,1,True,41.8881,12.5108,"Re di Roma, San Giovanni",San Giovanni,https://www.immobiliare.it/annunci/132362678/
+132362142,"Bilocale via Federico Sclopis 3, San Giovanni, Roma",1300.0,64 m²,2,1,1,True,41.8881,12.5108,"Re di Roma, San Giovanni",San Giovanni,https://www.immobiliare.it/annunci/132362142/
+103896711,"Trilocale vicolo delle Palle 33, Via Giulia, Roma",1950.0,63 m²,3,1,1,,41.8984,12.4662,Centro Storico,Via Giulia,https://www.immobiliare.it/annunci/103896711/
+132289598,"Bilocale via Francesco Petrarca 22, Esquilino, Roma",1350.0,60 m²,2,1,5,,41.8922,12.5054,"Termini, Repubblica",Esquilino,https://www.immobiliare.it/annunci/132289598/
+134910789,"Trilocale via Taro, Trieste - Coppedè, Roma",1600.0,74 m²,3,1,T,True,41.9227,12.5055,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/134910789/
+122366470,"Bilocale Circonvallazione Trionfale, Piazzale degli Eroi, Roma",1800.0,98 m²,2,2,3,True,41.9117,12.4496,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Piazzale degli Eroi,https://www.immobiliare.it/annunci/122366470/
+133502006,"Bilocale via Valdagno, Fleming, Roma",850.0,55 m²,2,1,T,True,41.9486,12.4729,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Fleming,https://www.immobiliare.it/annunci/133502006/
+132346972,"Bilocale ottimo stato, piano terra, San Giovanni, Roma",1150.0,63 m²,2,1,T,True,41.8881,12.5108,"Re di Roma, San Giovanni",San Giovanni,https://www.immobiliare.it/annunci/132346972/
+132124168,"Trilocale via dei Coronari 31, Piazza Navona, Roma",2450.0,90 m²,3,2,3,,41.9005,12.4708,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/132124168/
+134827029,"Trilocale via Prenestina 94, Pigneto, Roma",1750.0,76 m²,3,1,6,True,41.8909,12.5253,"Pigneto, San Lorenzo, Casal Bertone",Pigneto,https://www.immobiliare.it/annunci/134827029/
+133913739,"Quadrilocale ottimo stato, secondo piano, Salario - Porta Pia, Roma",4000.0,144 m²,4,2,2,True,41.9122,12.5029,"Salario, Trieste",Salario - Porta Pia,https://www.immobiliare.it/annunci/133913739/
+134051515,"Bilocale via Ippolito Nievo 61, Trastevere, Roma",1400.0,78 m²,2,1,6,True,41.8782,12.4677,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134051515/
+117598177,"Quadrilocale via Luigi Capuana, Talenti - Monte Sacro, Roma",1850.0,169 m²,4,2,3,True,41.9476,12.5474,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/117598177/
+132066920,"Trilocale via Appia Nuova 467, Furio Camillo, Roma",1600.0,125 m²,3,2,8,True,41.8731,12.5254,"Appio Latino, Colli Albani",Furio Camillo,https://www.immobiliare.it/annunci/132066920/
+134915661,"Bilocale via Giovanni da Empoli, Ostiense, Roma",1200.0,67 m²,2,1,2,,41.8734,12.4783,"Garbatella, Navigatori, Ostiense",Ostiense,https://www.immobiliare.it/annunci/134915661/
+129527832,"Appartamento viale Bruno Buozzi, Euclide, Roma",5900.0,280 m²,5+,3,1,True,41.9214,12.4816,"Parioli, Flaminio",Euclide,https://www.immobiliare.it/annunci/129527832/
+131337312,"Trilocale buono stato, primo piano, Euclide, Roma",2450.0,110 m²,3,3,1,True,41.9277,12.4763,"Parioli, Flaminio",Euclide,https://www.immobiliare.it/annunci/131337312/
+87616936,"Bilocale via della Casetta Mattei 315, Casetta Mattei - Corviale, Roma",1200.0,48 m²,2,1,2,True,41.8618,12.42,"Casetta Mattei, Pisana, Bravetta",Casetta Mattei - Corviale,https://www.immobiliare.it/annunci/87616936/
+132256174,"Trilocale via Capo d'Africa, Colosseo - Fori Imperiali, Roma",2300.0,90 m²,3,2,3,True,41.8887,12.4957,Centro Storico,Colosseo - Fori Imperiali,https://www.immobiliare.it/annunci/132256174/
+132837286,"Bilocale vicolo di Sant'Onofrio, Trastevere, Roma",2600.0,85 m²,2,1,4,,41.8989,12.4622,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/132837286/
+104633861,"Quadrilocale via Calabria, Sallustiano, Roma",6500.0,110 m²,4,1,,,41.9098,12.4976,Centro Storico,Sallustiano,https://www.immobiliare.it/annunci/104633861/
+104633865,"Trilocale via degli Artisti, Spagna, Roma",6500.0,110 m²,3,1,,,41.9051,12.4865,Centro Storico,Spagna,https://www.immobiliare.it/annunci/104633865/
+129970770,"Appartamento via del Plebiscito, Pantheon, Roma",5500.0,200 m²,,,3,,41.8963,12.4803,Centro Storico,Pantheon,https://www.immobiliare.it/annunci/129970770/
+134979115,"Trilocale via Paola Falconieri 59, Monteverde Nuovo, Roma",1450.0,95 m²,3,1,2,True,41.8744812,12.45250034,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Nuovo,https://www.immobiliare.it/annunci/134979115/
+52117981,"Trilocale via Vetulonia 64, San Giovanni, Roma",1690.0,89 m²,3,1,1,True,41.87540054,12.5078001,"Re di Roma, San Giovanni",San Giovanni,https://www.immobiliare.it/annunci/52117981/
+129342626,"Bilocale via Nazario Sauro 17d, Piazzale degli Eroi, Roma",2480.0,89 m²,2,2,3,True,41.91411972,12.45258045,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Piazzale degli Eroi,https://www.immobiliare.it/annunci/129342626/
+134466589,"Bilocale via Tomaso Monicelli 4, Monti Tiburtini, Roma",1000.0,70 m²,2,1,T,True,41.9111,12.5424,"Monti Tiburtini, Pietralata",Monti Tiburtini,https://www.immobiliare.it/annunci/134466589/
+128434722,"Appartamento piazza Stefano Jacini 5, Vigna Clara - Vigna Stelluti, Roma",5500.0,253 m²,5,3,8,True,41.9493,12.4654,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/128434722/
+133709494,"Monolocale via Mario de' Fiori 33, Spagna, Roma",1600.0,32 m²,1,1,4,,41.90605927,12.48083973,Centro Storico,Spagna,https://www.immobiliare.it/annunci/133709494/
+82709879,"Quadrilocale via Mario Menghini 8, Colli Albani, Roma",500.0,20 m²,4,1,6,,41.86975861,12.52855015,"Appio Latino, Colli Albani",Colli Albani,https://www.immobiliare.it/annunci/82709879/
+132371556,"Appartamento viale Di Villa Grazioli, Pinciano - Villa Ada, Roma",8000.0,260 m²,5,3+,3,True,41.9228,12.4988,"Parioli, Flaminio",Pinciano - Villa Ada,https://www.immobiliare.it/annunci/132371556/
+130028280,"Bilocale via Dei Gandolfi, Camilluccia - Farnesina, Roma",1400.0,75 m²,2,1,T,True,41.9302,12.4455,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/130028280/
+132336094,"Quadrilocale via Lungotevere Dei Mellini, Prati, Roma",3200.0,182 m²,4,2,1,True,41.9088,12.4718,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/132336094/
+117475391,"Trilocale via Margutta 100, Piazza del Popolo, Roma",4800.0,76 m²,3,2,1,True,41.9092,12.4789,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/117475391/
+133689540,"Appartamento via Giuseppe Vaccari, Camilluccia - Farnesina, Roma",2950.0,183 m²,5,2,3,True,41.9446,12.4552,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/133689540/
+124316783,"Monolocale via Paolo Emilio 71, Prati, Roma",850.0,32 m²,1,1,R,True,41.9102,12.4628,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/124316783/
+134370343,"Bilocale via Giuseppe Sinopoli 55, Appio Claudio - Statuario, Roma",1100.0,55 m²,2,2,1 - 2,,41.8374,12.5561,"Appio Claudio, Capannelle",Appio Claudio - Statuario,https://www.immobiliare.it/annunci/134370343/
+133146568,"Trilocale via Giuseppe Tomasi di Lampedusa 9, Fonte Ostiense, Roma",1200.0,80 m²,3,2,6,True,41.8161,12.4733,"Eur, Torrino, Tintoretto",Fonte Ostiense,https://www.immobiliare.it/annunci/133146568/
+134669571,"Appartamento via chiana 48, Trieste - Coppedè, Roma",4500.0,251 m²,5+,3+,6,True,41.9217,12.505,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/134669571/
+132933578,"Appartamento vicolo Scanderbeg, Trevi, Roma",3700.0,150 m²,5+,3,3,True,41.901,12.4848,Centro Storico,Trevi,https://www.immobiliare.it/annunci/132933578/
+132923238,"Appartamento via Sistina 145, Spagna, Roma",9000.0,255 m²,5+,3+,2,True,41.9038,12.4876,Centro Storico,Spagna,https://www.immobiliare.it/annunci/132923238/
+134940691,"Trilocale viale del Vignola 75, Flaminio, Roma",1511.0,63 m²,3,1,2,True,41.9251,12.4666,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/134940691/
+131320552,"Bilocale viale della Grande Muraglia, Torrino, Roma",1300.0,50 m²,2,1,3,True,41.816,12.4466,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/131320552/
+134827647,"Appartamento via Sicilia 241, Vittorio Veneto, Roma",2500.0,130 m²,5,1,3,True,41.9101,12.497,Centro Storico,Vittorio Veneto,https://www.immobiliare.it/annunci/134827647/
+130716762,"Appartamento via Francesco Crispi, Spagna, Roma",9800.0,320 m²,5+,3,T,True,41.9052,12.4859,Centro Storico,Spagna,https://www.immobiliare.it/annunci/130716762/
+134592851,"Bilocale via Frattina, Spagna, Roma",20000.0,170 m²,2,2,3,True,41.9042,12.4811,Centro Storico,Spagna,https://www.immobiliare.it/annunci/134592851/
+129497722,"Trilocale via della Bufalotta 663, Porta di Roma, Roma",1200.0,91 m²,3,1,1,,41.9645,12.5462,"Porta di Roma, Casal Boccone",Porta di Roma,https://www.immobiliare.it/annunci/129497722/
+133833990,"Trilocale via Giuseppe Palumbo 3, Mazzini - Delle Vittorie, Roma",1650.0,88 m²,3,1,2,True,41.9144,12.4546,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/133833990/
+124109017,"Trilocale via di Panico, Via Giulia, Roma",1500.0,75 m²,3,1,2,True,41.9005,12.4675,Centro Storico,Via Giulia,https://www.immobiliare.it/annunci/124109017/
+133699176,"Quadrilocale via Duccio di Buoninsegna 22, Tintoretto, Roma",1800.0,159 m²,4,3,1,True,41.8296,12.489,"Eur, Torrino, Tintoretto",Tintoretto,https://www.immobiliare.it/annunci/133699176/
+133913781,"Quadrilocale via Costantino Morin, Mazzini - Delle Vittorie, Roma",4500.0,110 m²,4,2,3,True,41.9124,12.4555,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/133913781/
+134333385,"Quadrilocale viale dei Romanisti 270, Alessandrino - Torre Spaccata, Roma",1100.0,140 m²,4,1,3,,41.8695,12.5703,"Alessandrino, Tor Sapienza, Torre Maura",Alessandrino - Torre Spaccata,https://www.immobiliare.it/annunci/134333385/
+134367305,"Quadrilocale via di Parione 29, Piazza Navona, Roma",3000.0,130 m²,4,2,3,True,41.8983,12.4706,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/134367305/
+133766088,"Quadrilocale Borgo Angelico, Borgo, Roma",3500.0,115 m²,4,1,4,True,41.9052,12.4591,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Borgo,https://www.immobiliare.it/annunci/133766088/
+126922345,"Appartamento via del Pantheon, Pantheon, Roma",7000.0,260 m²,5+,3+,2,True,41.8998,12.4768,Centro Storico,Pantheon,https://www.immobiliare.it/annunci/126922345/
+131255508,"Trilocale viale Parioli, Parioli, Roma",2300.0,78 m²,3,1,4,True,41.9257,12.4876,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/131255508/
+134819053,"Trilocale via dei Georgofili 104, Ardeatino - Montagnola, Roma",1500.0,105 m²,3,2,8,True,41.8521,12.4935,"Appia Pignatelli, Ardeatino, Montagnola",Ardeatino - Montagnola,https://www.immobiliare.it/annunci/134819053/
+132360664,"Bilocale via Federico Sclopis 3, San Giovanni, Roma",1150.0,65 m²,2,1,T,True,41.8881,12.5108,"Re di Roma, San Giovanni",San Giovanni,https://www.immobiliare.it/annunci/132360664/
+134496955,"Bilocale via Colonnello Tommaso Masala 42, Parco de' Medici - Muratella, Roma",950.0,65 m²,2,1,2,True,41.8284,12.3928,"Magliana, Trullo, Parco de' Medici",Parco de' Medici - Muratella,https://www.immobiliare.it/annunci/134496955/
+131672038,"Appartamento ottimo stato, primo piano, Mazzini - Delle Vittorie, Roma",3200.0,182 m²,5,2,1,True,41.9137,12.4575,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/131672038/
+132461076,"Monolocale piazza Costaguti 27, Ghetto - Portico d'Ottavia, Roma",1200.0,37 m²,1,1,2,,41.8935,12.4766,Centro Storico,Ghetto - Portico d'Ottavia,https://www.immobiliare.it/annunci/132461076/
+134824603,"Trilocale via Bernardo Barbiellini Amidei 42, Gemelli - Pineta Sacchetti, Roma",1500.0,100 m²,3,2,1,True,41.9244,12.4266,"Trionfale, Monte Mario, Ottavia",Gemelli - Pineta Sacchetti,https://www.immobiliare.it/annunci/134824603/
+119327873,"Monolocale via dei Monti Tiburtini, 770, Monti Tiburtini, Roma",1005.0,48 m²,1,1,T,True,41.9128,12.5527,"Monti Tiburtini, Pietralata",Monti Tiburtini,https://www.immobiliare.it/annunci/119327873/
+133903657,"Bilocale via Sistina, Spagna, Roma",2250.0,80 m²,2,2,2,True,41.9041,12.487,Centro Storico,Spagna,https://www.immobiliare.it/annunci/133903657/
+134023207,"Trilocale viale di Tor di Quinto 39, Fleming, Roma",1700.0,65 m²,3,1,1,,41.93746185,12.47360039,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Fleming,https://www.immobiliare.it/annunci/134023207/
+132538398,"Bilocale via Manfredi Azzarita, Cassia - San Godenzo, Roma",1450.0,80 m²,2,1,4,True,41.9613,12.4462,"Cassia, San Godenzo, Grottarossa",Cassia - San Godenzo,https://www.immobiliare.it/annunci/132538398/
+132114516,"Trilocale via Gino Capponi, Appio Latino, Roma",1600.0,79 m²,3,2,4,True,41.8744,12.5193,"Appio Latino, Colli Albani",Appio Latino,https://www.immobiliare.it/annunci/132114516/
+133700046,"Bilocale via Santa Giovanna Elisabetta 82, Cassia - San Godenzo, Roma",1000.0,50 m²,2,1,T,,41.9632,12.4556,"Cassia, San Godenzo, Grottarossa",Cassia - San Godenzo,https://www.immobiliare.it/annunci/133700046/
+134819015,"Bilocale via Tommaso Salvini 55, Parioli, Roma",1399.0,63 m²,2,1,T,,41.9304,12.4918,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/134819015/
+133728474,"Trilocale via Giuseppe Renato Bellot 44, Castel Fusano, Roma",1000.0,92 m²,3,2,4,True,41.7205,12.3082,"Lido di Ostia, Ostia Antica, Castel Fusano",Castel Fusano,https://www.immobiliare.it/annunci/133728474/
+52077061,"Appartamento via Roncegno 38, Camilluccia - Farnesina, Roma",1590.0,90 m²,,1,1,,41.93941116,12.44005966,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/52077061/
+134387097,"Trilocale via Cassia 878, Tomba di Nerone, Roma",1400.0,105 m²,3,2,1,,41.9699,12.4363,"Cassia, San Godenzo, Grottarossa",Tomba di Nerone,https://www.immobiliare.it/annunci/134387097/
+134775127,"Bilocale Circonvallazione Ostiense, Garbatella, Roma",1550.0,40 m²,2,1,9,True,41.8674,12.487,"Garbatella, Navigatori, Ostiense",Garbatella,https://www.immobiliare.it/annunci/134775127/
+134363667,"Quadrilocale via Panama 110, Pinciano - Villa Ada, Roma",2550.0,125 m²,4,2,1,True,41.92358017,12.50051975,"Parioli, Flaminio",Pinciano - Villa Ada,https://www.immobiliare.it/annunci/134363667/
+134346295,"Bilocale viale della Grande Muraglia 494, Torrino, Roma",1300.0,64 m²,2,1,"S, 2",True,41.8107,12.4395,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/134346295/
+74670154,"Appartamento via Misurina 97, Cortina d'Ampezzo, Roma",2300.0,200 m²,5+,3,1,True,41.9493,12.4481,"Camilluccia, Cortina d'Ampezzo",Cortina d'Ampezzo,https://www.immobiliare.it/annunci/74670154/
+129834642,"Appartamento viale Giulio Cesare, Prati, Roma",12000.0,360 m²,5+,3,5,True,41.909,12.4567,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/129834642/
+134995005,"Trilocale via Paolo Bentivoglio 41, Gregorio VII - Piccolomini, Roma",3000.0,80 m²,3,1,5,True,41.89976883,12.43962002,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/134995005/
+132932564,"Quadrilocale via Tullio Martello, Fleming, Roma",2300.0,150 m²,4,2,1,True,41.9455,12.4712,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Fleming,https://www.immobiliare.it/annunci/132932564/
+131610252,"Appartamento via Fulvio Tomassucci, Mostacciano, Roma",2800.0,220 m²,5,2,3,True,41.8038,12.4413,"Eur, Torrino, Tintoretto",Mostacciano,https://www.immobiliare.it/annunci/131610252/
+121300366,"Appartamento via San Cono, Borghesiana, Roma",1600.0,160 m²,5,3,"T, 1",,41.87762833,12.64892006,"Borghesiana, Finocchio, Rocca Cencia",Borghesiana,https://www.immobiliare.it/annunci/121300366/
+134413849,"Bilocale via Tuscolana 695, Quadraro, Roma",1200.0,55 m²,2,1,T,,41.8617,12.5539,"Cinecittà, Quadraro",Quadraro,https://www.immobiliare.it/annunci/134413849/
+133212874,"Trilocale buono stato, su più livelli, Medaglie d'Oro, Roma",1500.0,100 m²,3,2,1,True,41.9189,12.446,"Balduina, Medaglie d'Oro",Medaglie d'Oro,https://www.immobiliare.it/annunci/133212874/
+134052661,"Trilocale via Galileo Galilei, Esquilino, Roma",1300.0,57 m²,3,1,2,,41.8907,12.5046,"Termini, Repubblica",Esquilino,https://www.immobiliare.it/annunci/134052661/
+133887758,"Monolocale via Sicilia, Vittorio Veneto, Roma",1350.0,45 m²,1,1,3,True,41.9092,12.4933,Centro Storico,Vittorio Veneto,https://www.immobiliare.it/annunci/133887758/
+133414036,"Bilocale via Maria Montessori, Camilluccia - Farnesina, Roma",1300.0,75 m²,2,1,T,True,41.936,12.4381,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/133414036/
+133635260,"Quadrilocale via Giuseppe Sacconi, Flaminio, Roma",3500.0,170 m²,4,2,6,True,41.9307,12.4669,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/133635260/
+76015892,"Quadrilocale piazza Cola di Rienzo, Prati, Roma",3000.0,137 m²,4,3,3,True,41.9086,12.4678,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/76015892/
+134044927,"Bilocale vicolo del Lupo 9, Spagna, Roma",1900.0,30 m²,2,1,T,,41.9065,12.4792,Centro Storico,Spagna,https://www.immobiliare.it/annunci/134044927/
+131125592,"Bilocale via Angelo Berardi 20, Torpignattara, Roma",850.0,50 m²,2,1,1,,41.8773,12.5478,"Centocelle, Tor de' Schiavi",Torpignattara,https://www.immobiliare.it/annunci/131125592/
+104413899,"Trilocale ottimo stato, sesto piano, Mazzini - Delle Vittorie, Roma",2600.0,120 m²,3,2,6,True,41.9155,12.4546,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/104413899/
+120261992,"Trilocale ottimo stato, quarto piano, Colosseo - Fori Imperiali, Roma",2000.0,90 m²,3,1,4,True,41.8886,12.4991,Centro Storico,Colosseo - Fori Imperiali,https://www.immobiliare.it/annunci/120261992/
+120517966,"Appartamento piazza Mattei, Largo Argentina, Roma",11000.0,200 m²,5+,3,2,True,41.8939,12.4776,Centro Storico,Largo Argentina,https://www.immobiliare.it/annunci/120517966/
+134050463,"Monolocale via Ippolito Nievo 61, Trastevere, Roma",1175.0,67 m²,1,1,5,True,41.8782,12.4677,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134050463/
+134800115,"Bilocale vicolo dei Prati Fiscali 98, Nuovo Salario, Roma",850.0,45 m²,2,1,T,,41.9474,12.5238,"Talenti, Monte Sacro, Nuovo Salario",Nuovo Salario,https://www.immobiliare.it/annunci/134800115/
+133657344,"Bilocale viale dell'Umanesimo 35, Eur, Roma",1500.0,65 m²,2,1,1,True,41.82052994,12.47576046,"Eur, Torrino, Tintoretto",Eur,https://www.immobiliare.it/annunci/133657344/
+134330815,"Bilocale via di Vigna Stelluti 212, Vigna Clara - Vigna Stelluti, Roma",1500.0,60 m²,2,1,1,True,41.94708252,12.46902847,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/134330815/
+131070554,"Bilocale via Lima 53, Pinciano - Villa Ada, Roma",2500.0,74 m²,2,1,"S3, 5",True,41.9246,12.4971,"Parioli, Flaminio",Pinciano - Villa Ada,https://www.immobiliare.it/annunci/131070554/
+133284570,"Trilocale via Guido Reni, Flaminio, Roma",2800.0,80 m²,3,2,T,True,41.9276886,12.46541023,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/133284570/
+103384242,"Quadrilocale via Clarice Tartufari 161, Trigoria, Roma",1400.0,120 m²,4,2,2,True,41.75157166,12.43752956,"Trigoria, Castel Romano",Trigoria,https://www.immobiliare.it/annunci/103384242/
+85398578,"Bilocale via dei Carafa, Pisana - Bravetta, Roma",970.0,40 m²,2,1,T,,41.8645,12.4176,"Casetta Mattei, Pisana, Bravetta",Pisana - Bravetta,https://www.immobiliare.it/annunci/85398578/
+132417624,"Bilocale via dei Marsi 67, San Lorenzo, Roma",1500.0,60 m²,2,1,1,True,41.89614868,12.51519012,"Pigneto, San Lorenzo, Casal Bertone",San Lorenzo,https://www.immobiliare.it/annunci/132417624/
+134598967,"Bilocale via di San Teodoro, Colosseo - Fori Imperiali, Roma",1300.0,45 m²,2,1,3,,41.8898,12.4839,Centro Storico,Colosseo - Fori Imperiali,https://www.immobiliare.it/annunci/134598967/
+96714474,"Appartamento nuovo, ottavo piano, Ostiense, Roma",4000.0,180 m²,5,2,8,True,41.8705,12.4819,"Garbatella, Navigatori, Ostiense",Ostiense,https://www.immobiliare.it/annunci/96714474/
+123807709,"Trilocale viale Cortina d'Ampezzo 99, Cortina d'Ampezzo, Roma",1180.0,80 m²,3,2,3,True,41.95132065,12.44721031,"Camilluccia, Cortina d'Ampezzo",Cortina d'Ampezzo,https://www.immobiliare.it/annunci/123807709/
+85398188,"Monolocale via dei Carafa 164, Casetta Mattei - Corviale, Roma",760.0,40 m²,1,1,T,,41.8637,12.4195,"Casetta Mattei, Pisana, Bravetta",Casetta Mattei - Corviale,https://www.immobiliare.it/annunci/85398188/
+134606241,"Bilocale via Gerolamo Tiraboschi, Talenti - Monte Sacro, Roma",1100.0,43 m²,2,1,3,True,41.9402,12.5418,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/134606241/
+133274968,"Bilocale via Luciano Manara 32, Trastevere, Roma",1500.0,40 m²,2,1,3,True,41.8879509,12.46858978,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/133274968/
+117289735,"Monolocale via del Fosso della Castelluccia 146, Castel di Leva, Roma",500.0,30 m²,1,1,1,,41.76851273,12.51445961,"Castel di Leva, Vallerano, Fonte Laurentina",Castel di Leva,https://www.immobiliare.it/annunci/117289735/
+133276230,"Bilocale via Luciano Manara 43, Trastevere, Roma",1850.0,60 m²,2,1,3,True,41.88805008,12.46813965,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/133276230/
+134973327,"Quadrilocale via del corso, Trevi, Roma",3500.0,45 m²,4,1,2,True,41.90885544,12.47721767,Centro Storico,Trevi,https://www.immobiliare.it/annunci/134973327/
+134130149,"Bilocale via cherso 170, Villa Gordiani, Roma",850.0,42 m²,2,,2,,41.8961,12.5619,"Centocelle, Tor de' Schiavi",Villa Gordiani,https://www.immobiliare.it/annunci/134130149/
+133459672,"Bilocale Arco di Santa Margherita 9, Campo de' Fiori, Roma",1680.0,60 m²,2,1,1,,41.8964119,12.47087955,Centro Storico,Campo de' Fiori,https://www.immobiliare.it/annunci/133459672/
+134315645,"Trilocale viale Spartaco 113, Appio Claudio - Statuario, Roma",1300.0,100 m²,3,1,2,True,41.85578156,12.55935001,"Appio Claudio, Capannelle",Appio Claudio - Statuario,https://www.immobiliare.it/annunci/134315645/
+134848913,"Bilocale buono stato, secondo piano, Ardeatino - Montagnola, Roma",1200.0,60 m²,2,1,2,True,41.8518,12.4935,"Appia Pignatelli, Ardeatino, Montagnola",Ardeatino - Montagnola,https://www.immobiliare.it/annunci/134848913/
+124683643,"Bilocale via Alessandro Algardi 8, Monteverde Vecchio, Roma",1100.0,55 m²,2,1,T,,41.88504028,12.45732975,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Vecchio,https://www.immobiliare.it/annunci/124683643/
+129416874,"Monolocale via Antonio Lotti 260, Infernetto, Roma",1100.0,40 m²,1,1,S - T,,41.75363541,12.3771925,"Axa, Casal Palocco, Infernetto",Infernetto,https://www.immobiliare.it/annunci/129416874/
+133571722,"Monolocale via della Camilluccia 305, Camilluccia - Farnesina, Roma",1000.0,30 m²,1,1,1,True,41.93743134,12.44258022,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/133571722/
+134796155,"Trilocale ottimo stato, sesto piano, Esquilino, Roma",2300.0,83 m²,3,2,6,True,41.8893,12.5064,"Termini, Repubblica",Esquilino,https://www.immobiliare.it/annunci/134796155/
+133913805,"Bilocale via di San Giovanni in Laterano 85, Colosseo - Fori Imperiali, Roma",1600.0,40 m²,2,1,4,True,41.88835144,12.50020981,Centro Storico,Colosseo - Fori Imperiali,https://www.immobiliare.it/annunci/133913805/
+133094804,"Bilocale ottimo stato, secondo piano, Casal Bertone, Roma",1600.0,75 m²,2,1,2,True,41.89773941,12.53693008,"Pigneto, San Lorenzo, Casal Bertone",Casal Bertone,https://www.immobiliare.it/annunci/133094804/
+131996086,"Bilocale nuovo, piano terra, Pisana - Bravetta, Roma",1200.0,60 m²,2,1,T,True,41.88452148,12.40427017,"Casetta Mattei, Pisana, Bravetta",Pisana - Bravetta,https://www.immobiliare.it/annunci/131996086/
+134419305,"Trilocale via Giulianova 14, Castelverde, Roma",750.0,80 m²,3,2,2,True,41.89728165,12.69771957,"Lunghezza, Castelverde",Castelverde,https://www.immobiliare.it/annunci/134419305/
+114424139,"Trilocale via Faleria, Re di Roma, Roma",2400.0,80 m²,3,1,,,41.8829,12.5099,"Re di Roma, San Giovanni",Re di Roma,https://www.immobiliare.it/annunci/114424139/
+119981742,"Monolocale largo Francesco Anzani, Trastevere, Roma",2350.0,70 m²,1,1,,,41.8794,12.4686,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/119981742/
+134336447,"Appartamento via Colfelice, Colli Albani, Roma",1350.0,85 m²,,,5,,41.8694,12.5315,"Appio Latino, Colli Albani",Colli Albani,https://www.immobiliare.it/annunci/134336447/
+132362146,"Appartamento via Colfelice, Colli Albani, Roma",1250.0,80 m²,,,4,,41.8694,12.5315,"Appio Latino, Colli Albani",Colli Albani,https://www.immobiliare.it/annunci/132362146/
+128978986,"Appartamento piazza Camillo Finocchiaro Aprile, Appio Latino, Roma",1050.0,55 m²,,,1,,41.8765,12.52,"Appio Latino, Colli Albani",Appio Latino,https://www.immobiliare.it/annunci/128978986/
+50797759,"Trilocale via Arrigo Davila 89, Colli Albani, Roma",1400.0,80 m²,3,2,1,True,41.86899948,12.52709961,"Appio Latino, Colli Albani",Colli Albani,https://www.immobiliare.it/annunci/50797759/
+89525851,"Monolocale via Tor de' Schiavi 325, Tor de' Schiavi, Roma",690.0,52 m²,1,1,7,True,41.89223862,12.55972958,"Centocelle, Tor de' Schiavi",Tor de' Schiavi,https://www.immobiliare.it/annunci/89525851/
+132613238,"Bilocale via Tevere 31, Pinciano - Villa Ada, Roma",1650.0,75 m²,2,1,3,True,41.91212082,12.49687004,"Parioli, Flaminio",Pinciano - Villa Ada,https://www.immobiliare.it/annunci/132613238/
+131280120,"Trilocale via Lucio Volumnio, Capannelle - Statuario, Roma",1800.0,85 m²,3,2,T,,41.8366,12.5449,"Appio Claudio, Capannelle",Capannelle - Statuario,https://www.immobiliare.it/annunci/131280120/
+134562435,"Monolocale viale San Giovanni Bosco 86, Cinecittà, Roma",800.0,40 m²,1,1,6,True,41.8603,12.5614,"Cinecittà, Quadraro",Cinecittà,https://www.immobiliare.it/annunci/134562435/
+134726291,"Appartamento viale Cortina d'Ampezzo, Cortina d'Ampezzo, Roma",2400.0,189 m²,5,3,2,True,41.9479,12.4437,"Camilluccia, Cortina d'Ampezzo",Cortina d'Ampezzo,https://www.immobiliare.it/annunci/134726291/
+123874285,"Bilocale via Virgilio, Prati, Roma",3000.0,67 m²,2,1,4,True,41.9068,12.4656,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/123874285/
+122120894,"Quadrilocale via Gaetano Donizetti, Pinciano - Villa Ada, Roma",1900.0,140 m²,4,2,R,True,41.9181,12.4954,"Parioli, Flaminio",Pinciano - Villa Ada,https://www.immobiliare.it/annunci/122120894/
+134054513,"Trilocale via Tuscolana 1390, Appio Claudio - Statuario, Roma",1360.0,94 m²,3,2,5,True,41.8549,12.5655,"Appio Claudio, Capannelle",Appio Claudio - Statuario,https://www.immobiliare.it/annunci/134054513/
+134371119,"Trilocale via del corso, Trevi, Roma",2000.0,82 m²,3,2,2,True,41.8974,12.4814,Centro Storico,Trevi,https://www.immobiliare.it/annunci/134371119/
+134905887,"Quadrilocale via Frassinoro, Vitinia, Roma",1800.0,107 m²,4,2,1,,41.7893,12.4135,"Acilia, Casal Bernocchi, Centro Giano, Dragona, Malafede, Vitinia",Vitinia,https://www.immobiliare.it/annunci/134905887/
+130519394,"Appartamento via dei Condotti, Spagna, Roma",8500.0,200 m²,5+,3+,1,,41.9048,12.4794,Centro Storico,Spagna,https://www.immobiliare.it/annunci/130519394/
+118352879,"Bilocale via dei Coronari, Piazza Navona, Roma",2500.0,80 m²,2,1,3,True,41.9004,12.4702,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/118352879/
+133100350,"Bilocale via Amedeo Cencelli, Torpignattara, Roma",1200.0,70 m²,2,1,T,,41.8779,12.5428,"Centocelle, Tor de' Schiavi",Torpignattara,https://www.immobiliare.it/annunci/133100350/
+134668285,"Trilocale via Aurelia 58, Gregorio VII - Piccolomini, Roma",2000.0,60 m²,3,1,1,True,41.8999,12.4522,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/134668285/
+127479276,"Bilocale via Crescenzo del Monte, Trastevere, Roma",2000.0,60 m²,2,1,8,True,41.8746,12.4667,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/127479276/
+134795327,"Bilocale via dei Ciancaleoni 45, Monti, Roma",1800.0,44 m²,2,1,4,,41.8963,12.4931,Centro Storico,Monti,https://www.immobiliare.it/annunci/134795327/
+134641563,"Appartamento viale Castro Pretorio 62, Castro Pretorio, Roma",3300.0,187 m²,5,3,1,,41.9043,12.5061,"Termini, Repubblica",Castro Pretorio,https://www.immobiliare.it/annunci/134641563/
+89815721,"Monolocale via degli Orti Gianicolensi 5, Monteverde Vecchio, Roma",850.0,55 m²,1,1,T,True,41.8773,12.456,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Vecchio,https://www.immobiliare.it/annunci/89815721/
+131370906,"Appartamento via Luigi Bodio, Vigna Clara - Vigna Stelluti, Roma",4600.0,250 m²,5,3,4,True,41.9451,12.4666,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/131370906/
+133774650,"Bilocale via della Cisterna, Trastevere, Roma",2250.0,70 m²,2,2,2,True,41.8887,12.4713,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/133774650/
+131527596,"Bilocale via Ettore Rolli, Trastevere, Roma",1450.0,56 m²,2,1,4,True,41.8749,12.4677,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/131527596/
+129044180,"Bilocale via Di Rocca Cencia 272, Rocca Cencia, Roma",2200.0,303 m²,2,2,T,,41.8852,12.6959,"Borghesiana, Finocchio, Rocca Cencia",Rocca Cencia,https://www.immobiliare.it/annunci/129044180/
+126180241,"Quadrilocale Borgo Pio, Borgo, Roma",3300.0,101 m²,4,2,4,,41.904,12.459,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Borgo,https://www.immobiliare.it/annunci/126180241/
+121615620,"Appartamento via Gaetano Sacchi, Trastevere, Roma",7500.0,172 m²,5,2,2,True,41.8862,12.4676,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/121615620/
+129143214,"Monolocale via Leone IV 113, Prati, Roma",1300.0,40 m²,1,1,2,True,41.9096,12.4551,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/129143214/
+133857896,"Trilocale via bisagno 14, Trieste - Coppedè, Roma",1500.0,73 m²,3,1,3,,41.9235,12.5119,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/133857896/
+129076290,"Trilocale va raffaele capelli, Fleming, Roma",1650.0,111 m²,3,2,2,True,41.9493,12.4762,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Fleming,https://www.immobiliare.it/annunci/129076290/
+130588566,"Appartamento via di Santa Melania, Aventino, Roma",11000.0,500 m²,5+,3+,R,,41.8815,12.4806,"Aventino, San Saba, Caracalla",Aventino,https://www.immobiliare.it/annunci/130588566/
+133855660,"Quadrilocale via Alfredo Panzini 61, Talenti - Monte Sacro, Roma",1500.0,125 m²,4,2,1,True,41.9523,12.5449,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/133855660/
+131596238,"Appartamento via di Sant'Erasmo, San Giovanni, Roma",3300.0,143 m²,5,2,5,True,41.8838,12.4988,"Re di Roma, San Giovanni",San Giovanni,https://www.immobiliare.it/annunci/131596238/
+132514738,"Bilocale via Francesco Scaduto, Baldo degli Ubaldi, Roma",1700.0,60 m²,2,1,1,True,41.9012,12.4319,"Gregorio VII, Baldo degli Ubaldi",Baldo degli Ubaldi,https://www.immobiliare.it/annunci/132514738/
+134791641,"Quadrilocale via del Fosso della Castelluccia, Castel di Leva, Roma",1400.0,136 m²,4,2,T,,41.7745,12.5076,"Castel di Leva, Vallerano, Fonte Laurentina",Castel di Leva,https://www.immobiliare.it/annunci/134791641/
+132842340,"Trilocale via Marziale, Balduina, Roma",1200.0,76 m²,3,1,T,True,41.912,12.443,"Balduina, Medaglie d'Oro",Balduina,https://www.immobiliare.it/annunci/132842340/
+134936919,"Trilocale via della Giuliana, Piazzale degli Eroi, Roma",1900.0,86 m²,3,1,5,True,41.9132,12.4542,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Piazzale degli Eroi,https://www.immobiliare.it/annunci/134936919/
+111128705,"Bilocale via del Fosso di Bravetta 27, Pisana - Bravetta, Roma",1050.0,90 m²,2,1,"T, 2, 3",,41.874,12.4154,"Casetta Mattei, Pisana, Bravetta",Pisana - Bravetta,https://www.immobiliare.it/annunci/111128705/
+99094768,"Bilocale via Luigi Ceci 21, Monteverde Vecchio, Roma",1100.0,60 m²,2,1,3,True,41.8724,12.4614,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Vecchio,https://www.immobiliare.it/annunci/99094768/
+134823171,"Quadrilocale via di Val Cannuta, Aurelio - Val Cannuta, Roma",2500.0,150 m²,4,2,1,True,41.8977,12.4092,"Aurelio, Boccea",Aurelio - Val Cannuta,https://www.immobiliare.it/annunci/134823171/
+123543123,"Quadrilocale via della Cava Aurelia, Gregorio VII - Piccolomini, Roma",3500.0,165 m²,4,2,5,True,41.8959,12.4502,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/123543123/
+133631714,"Trilocale via Panisperna, Monti, Roma",3200.0,164 m²,3,2,2,True,41.8962,12.4908,Centro Storico,Monti,https://www.immobiliare.it/annunci/133631714/
+122999736,"Quadrilocale via di Villa Emiliani, Parioli, Roma",3000.0,130 m²,4,1,3,True,41.9292,12.4904,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/122999736/
+133733346,"Trilocale viale Tito Labieno 24, Appio Claudio - Statuario, Roma",1500.0,126 m²,3,2,4,True,41.8532,12.5668,"Appio Claudio, Capannelle",Appio Claudio - Statuario,https://www.immobiliare.it/annunci/133733346/
+129952944,"Quadrilocale via Germanico 170, Prati, Roma",2500.0,96 m²,4,1,3,True,41.9088,12.4617,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/129952944/
+122242928,"Trilocale via della Pigna, Pantheon, Roma",4400.0,152 m²,3,3,3,True,41.897,12.478,Centro Storico,Pantheon,https://www.immobiliare.it/annunci/122242928/
+133651588,"Trilocale via Marforio 16, Alessandrino - Torre Spaccata, Roma",1000.0,85 m²,3,1,1,True,41.8675,12.5803,"Alessandrino, Tor Sapienza, Torre Maura",Alessandrino - Torre Spaccata,https://www.immobiliare.it/annunci/133651588/
+132369320,"Monolocale via delle Vigne, Trullo - Colle del Sole, Roma",900.0,40 m²,1,1,T,True,41.8403,12.422,"Magliana, Trullo, Parco de' Medici",Trullo - Colle del Sole,https://www.immobiliare.it/annunci/132369320/
+84729954,"Monolocale via di Grotte Portella, Tor Vergata, Roma",950.0,55 m²,1,1,2,True,41.8421,12.6497,"Anagnina, Romanina, Tor Vergata",Tor Vergata,https://www.immobiliare.it/annunci/84729954/
+134778753,"Appartamento via di Bravetta, Pisana - Bravetta, Roma",2500.0,244 m²,5+,3,T,True,41.8768,12.4261,"Casetta Mattei, Pisana, Bravetta",Pisana - Bravetta,https://www.immobiliare.it/annunci/134778753/
+129825896,"Appartamento via di Santa Melania, Aventino, Roma",11000.0,558 m²,5+,3+,T,,41.8815,12.4806,"Aventino, San Saba, Caracalla",Aventino,https://www.immobiliare.it/annunci/129825896/
+97961730,"Quadrilocale via del corso, Piazza del Popolo, Roma",7000.0,150 m²,4,2,5,,41.907,12.4779,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/97961730/
+134782345,"Quadrilocale via Copenaghen, Torrino, Roma",2200.0,130 m²,4,2,2,True,41.823,12.4534,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/134782345/
+128791794,"Trilocale via della Pigna, Pantheon, Roma",4200.0,152 m²,3,3,3,True,41.897,12.478,Centro Storico,Pantheon,https://www.immobiliare.it/annunci/128791794/
+119764418,"Appartamento piazza Farnese, Campo de' Fiori, Roma",10800.0,350 m²,5+,3,2,True,41.8949,12.4711,Centro Storico,Campo de' Fiori,https://www.immobiliare.it/annunci/119764418/
+131284754,"Bilocale via Lucio Volumnio, Capannelle - Statuario, Roma",1300.0,50 m²,2,1,T,,41.8366,12.5449,"Appio Claudio, Capannelle",Capannelle - Statuario,https://www.immobiliare.it/annunci/131284754/
+134819059,"Bilocale via Ombrone 9, Trieste - Coppedè, Roma",2200.0,53 m²,2,1,2,True,41.9178,12.5027,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/134819059/
+130566158,"Bilocale viale Giorgio Ribotta, Torrino, Roma",2300.0,80 m²,2,1,18,True,41.821,12.4592,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/130566158/
+132227520,"Trilocale viale Avignone, Torrino, Roma",1700.0,100 m²,3,2,4,True,41.8194,12.4559,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/132227520/
+135002599,"Bilocale via Prisciano, Balduina, Roma",2500.0,41 m²,2,1,2,True,41.9251,12.4467,"Balduina, Medaglie d'Oro",Balduina,https://www.immobiliare.it/annunci/135002599/
+122525640,"Bilocale via Piacenza, Monti, Roma",10000.0,80 m²,2,2,1,True,41.9,12.4896,Centro Storico,Monti,https://www.immobiliare.it/annunci/122525640/
+78156478,"Bilocale via di Grotte Portella, Tor Vergata, Roma",1100.0,65 m²,2,1,2,True,41.842,12.6497,"Anagnina, Romanina, Tor Vergata",Tor Vergata,https://www.immobiliare.it/annunci/78156478/
+131404384,"Quadrilocale via dei Ramni, San Lorenzo, Roma",2000.0,102 m²,4,1,2,True,41.8996,12.5118,"Pigneto, San Lorenzo, Casal Bertone",San Lorenzo,https://www.immobiliare.it/annunci/131404384/
+134732405,"Quadrilocale via Alfonso Rendano, Africano - Villa Chigi, Roma",2190.0,125 m²,4,2,T,True,41.9352,12.515,"Salario, Trieste",Africano - Villa Chigi,https://www.immobiliare.it/annunci/134732405/
+134495261,"Trilocale via Mar della Cina 179, Torrino, Roma",1450.0,89 m²,3,2,T,,41.8128,12.4395,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/134495261/
+134337565,"Bilocale via San Silverio 31, Gregorio VII - Piccolomini, Roma",2000.0,65 m²,2,1,2,True,41.8948,12.4495,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/134337565/
+133108822,"Bilocale via Annia, Colosseo - Fori Imperiali, Roma",3500.0,45 m²,2,1,2,True,41.8875,12.496,Centro Storico,Colosseo - Fori Imperiali,https://www.immobiliare.it/annunci/133108822/
+131403816,"Bilocale via Carlo Dapporto, Porta di Roma, Roma",1100.0,60 m²,2,1,2,True,41.9755,12.5353,"Porta di Roma, Casal Boccone",Porta di Roma,https://www.immobiliare.it/annunci/131403816/
+126582291,"Trilocale via degli Orti della Farnesina, Vigna Clara - Vigna Stelluti, Roma",1700.0,115 m²,3,2,6,True,41.9451,12.4611,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/126582291/
+124989475,"Bilocale via Tomba di Nerone, Tomba di Nerone, Roma",1300.0,50 m²,2,1,6,True,41.9644,12.4419,"Cassia, San Godenzo, Grottarossa",Tomba di Nerone,https://www.immobiliare.it/annunci/124989475/
+131121294,"Quadrilocale via Alberico II, Borgo, Roma",2900.0,133 m²,4,2,1,True,41.9049,12.4631,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Borgo,https://www.immobiliare.it/annunci/131121294/
+126994569,"Trilocale via del Gambero, Spagna, Roma",14000.0,129 m²,3,3,4,True,41.9033,12.4803,Centro Storico,Spagna,https://www.immobiliare.it/annunci/126994569/
+124364685,"Bilocale via Campagnano, Cassia - San Godenzo, Roma",1300.0,60 m²,2,1,T,,41.9624,12.4568,"Cassia, San Godenzo, Grottarossa",Cassia - San Godenzo,https://www.immobiliare.it/annunci/124364685/
+130987900,"Bilocale viale di Villa Pamphili 65, Monteverde Vecchio, Roma",1050.0,74 m²,2,1,4,True,41.8793,12.4567,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Vecchio,https://www.immobiliare.it/annunci/130987900/
+129942700,"Monolocale via Campofiorito 231, Rocca Cencia, Roma",1200.0,90 m²,1,1,T,,41.865,12.6981,"Borghesiana, Finocchio, Rocca Cencia",Rocca Cencia,https://www.immobiliare.it/annunci/129942700/
+133601312,"Bilocale piazzale dei Caduti della Montagnola 72, Ardeatino - Montagnola, Roma",1150.0,55 m²,2,1,6,True,41.8455,12.4821,"Appia Pignatelli, Ardeatino, Montagnola",Ardeatino - Montagnola,https://www.immobiliare.it/annunci/133601312/
+124921409,"Bilocale via Timavo, Mazzini - Delle Vittorie, Roma",1650.0,40 m²,2,1,2,,41.9211,12.462,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/124921409/
+123168695,"Bilocale via Massimi, Balduina, Roma",1600.0,65 m²,2,1,T,True,41.9285,12.4412,"Balduina, Medaglie d'Oro",Balduina,https://www.immobiliare.it/annunci/123168695/
+134605411,"Bilocale via clisio 9, Trieste - Coppedè, Roma",1250.0,66 m²,2,1,1,True,41.9238,12.5111,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/134605411/
+133509888,"Appartamento via della Camilluccia, Camilluccia - Farnesina, Roma",5800.0,324 m²,5+,3+,3,True,41.9427,12.4484,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/133509888/
+120542074,"Appartamento piazza Navona, Piazza Navona, Roma",15000.0,280 m²,5+,3+,3,True,41.8978,12.4732,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/120542074/
+130526002,"Quadrilocale piazza Stefano Jacini, Vigna Clara - Vigna Stelluti, Roma",5500.0,180 m²,4,3,6,True,41.9494,12.4656,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/130526002/
+120465006,"Trilocale via La Sila 14, Cortina d'Ampezzo, Roma",1850.0,120 m²,3,2,T,True,41.9529,12.4517,"Camilluccia, Cortina d'Ampezzo",Cortina d'Ampezzo,https://www.immobiliare.it/annunci/120465006/
+124766213,"Bilocale via Giuseppe Taverna 44, Monte Mario - Trionfale, Roma",850.0,64 m²,2,1,3,True,41.9385,12.4278,"Trionfale, Monte Mario, Ottavia",Monte Mario - Trionfale,https://www.immobiliare.it/annunci/124766213/
+134124597,"Appartamento via di Sant'Angela Merici 40, Bologna, Roma",3500.0,180 m²,5+,2,3,True,41.92398071,12.52369976,"Bologna, Policlinico",Bologna,https://www.immobiliare.it/annunci/134124597/
+133769130,"Bilocale via dei Capocci, Monti, Roma",1900.0,72 m²,2,1,1,,41.8965,12.4938,Centro Storico,Monti,https://www.immobiliare.it/annunci/133769130/
+134959757,"Trilocale via del Casale Paoloni 114, Tor Vergata, Roma",700.0,57 m²,3,1,T,True,41.8283,12.6351,"Anagnina, Romanina, Tor Vergata",Tor Vergata,https://www.immobiliare.it/annunci/134959757/
+134782997,"Quadrilocale viale del Tintoretto, Tintoretto, Roma",1600.0,148 m²,4,2,3,True,41.8337,12.4941,"Eur, Torrino, Tintoretto",Tintoretto,https://www.immobiliare.it/annunci/134782997/
+132444366,"Quadrilocale via La Spezia, San Giovanni, Roma",3000.0,183 m²,4,2,6,True,41.886,12.5133,"Re di Roma, San Giovanni",San Giovanni,https://www.immobiliare.it/annunci/132444366/
+135006325,"Bilocale via Ermanno Carlotto 41, Ostia Levante, Roma",870.0,62 m²,2,2,1,True,41.733,12.2886,"Lido di Ostia, Ostia Antica, Castel Fusano",Ostia Levante,https://www.immobiliare.it/annunci/135006325/
+133478588,"Bilocale via taranto 95, Villa Fiorelli, Roma",1200.0,55 m²,2,1,3,True,41.8826,12.5219,"Re di Roma, San Giovanni",Villa Fiorelli,https://www.immobiliare.it/annunci/133478588/
+134529241,"Trilocale via Giustino De Jacobis, Garbatella, Roma",1400.0,82 m²,3,1,T,True,41.8616,12.4908,"Garbatella, Navigatori, Ostiense",Garbatella,https://www.immobiliare.it/annunci/134529241/
+128455862,"Appartamento via di San Saba, San Saba - Caracalla, Roma",2200.0,130 m²,5,1,1,True,41.878,12.4853,"Aventino, San Saba, Caracalla",San Saba - Caracalla,https://www.immobiliare.it/annunci/128455862/
+127060905,"Quadrilocale via San Lucio, Gregorio VII - Piccolomini, Roma",3800.0,132 m²,4,2,3,True,41.893,12.4422,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/127060905/
+116987125,"Bilocale via Antonio Rubino 13, Garbatella, Roma",1200.0,55 m²,2,1,T,True,41.8628,12.4912,"Garbatella, Navigatori, Ostiense",Garbatella,https://www.immobiliare.it/annunci/116987125/
+134936039,"Appartamento via Giacinta Pezzana, Parioli, Roma",7500.0,360 m²,5+,3+,1,True,41.9319,12.4944,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/134936039/
+134852777,"Appartamento via dei Crociferi, Trevi, Roma",4500.0,165 m²,5,3+,2,True,41.9009,12.482,Centro Storico,Trevi,https://www.immobiliare.it/annunci/134852777/
+132362876,"Bilocale via degli Zingari 56, Monti, Roma",2200.0,50 m²,2,1,5,True,41.8951,12.4918,Centro Storico,Monti,https://www.immobiliare.it/annunci/132362876/
+119664818,"Trilocale via Errico Malatesta 19, Villa Bonelli, Roma",1170.0,100 m²,3,2,4,True,41.8479,12.4479,"Portuense, Villa Bonelli",Villa Bonelli,https://www.immobiliare.it/annunci/119664818/
+130235234,"Appartamento via Cassia 124, Vigna Clara - Vigna Stelluti, Roma",3800.0,213 m²,5,3+,1,True,41.9448,12.4644,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/130235234/
+133088958,"Quadrilocale via Flaminia Nuova, Fleming, Roma",3900.0,178 m²,4,3,1,,41.9493,12.4709,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Fleming,https://www.immobiliare.it/annunci/133088958/
+134023729,"Trilocale via Capo dell'Argentiera, Ostia Levante, Roma",1000.0,75 m²,3,2,T,True,41.7418,12.2859,"Lido di Ostia, Ostia Antica, Castel Fusano",Ostia Levante,https://www.immobiliare.it/annunci/134023729/
+133412042,"Trilocale via Vittorio Veneto, Vittorio Veneto, Roma",4500.0,115 m²,3,2,6,True,41.9078,12.4895,Centro Storico,Vittorio Veneto,https://www.immobiliare.it/annunci/133412042/
+133378902,"Appartamento via Bernardino Molinari 15, Camilluccia - Farnesina, Roma",3800.0,240 m²,5,3,2,True,41.9462,12.4535,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/133378902/
+129947026,"Bilocale largo del Porto di Roma, Ostia Ponente, Roma",840.0,65 m²,2,1,1,True,41.7381,12.252,"Lido di Ostia, Ostia Antica, Castel Fusano",Ostia Ponente,https://www.immobiliare.it/annunci/129947026/
+130264670,"Quadrilocale via della Riserva Grande, Casalotti, Roma",1500.0,120 m²,4,2,4,True,41.9477,12.3744,"Casalotti, Casal Selce, Maglianella",Casalotti,https://www.immobiliare.it/annunci/130264670/
+134597511,"Appartamento via Ronciglione, Vigna Clara - Vigna Stelluti, Roma",13500.0,570 m²,5+,3+,3,True,41.9426,12.4669,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/134597511/
+131501516,"Quadrilocale via 4 Novembre, Colosseo - Fori Imperiali, Roma",4600.0,110 m²,4,2,5,True,41.8967,12.4853,Centro Storico,Colosseo - Fori Imperiali,https://www.immobiliare.it/annunci/131501516/
+130336846,"Trilocale via del corso, Trevi, Roma",14000.0,130 m²,3,3,4,True,41.8989,12.4813,Centro Storico,Trevi,https://www.immobiliare.it/annunci/130336846/
+129570160,"Bilocale via Marghera, Castro Pretorio, Roma",1700.0,55 m²,2,2,3,True,41.9032,12.5047,"Termini, Repubblica",Castro Pretorio,https://www.immobiliare.it/annunci/129570160/
+126482089,"Quadrilocale via Duccio Galimberti 47, Balduina, Roma",2500.0,141 m²,4,2,4,True,41.9133,12.442,"Balduina, Medaglie d'Oro",Balduina,https://www.immobiliare.it/annunci/126482089/
+122192144,"Appartamento via Simone Martini, Tintoretto, Roma",2700.0,214 m²,5,3,5,True,41.8266,12.4876,"Eur, Torrino, Tintoretto",Tintoretto,https://www.immobiliare.it/annunci/122192144/
+134915277,"Bilocale via di San Pantaleo, Piazza Navona, Roma",2980.0,57 m²,2,1,4,True,41.8975,12.4725,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/134915277/
+129730576,"Quadrilocale viale Africa 40, Eur, Roma",2200.0,154 m²,4,2,"T, 1",True,41.8247,12.4761,"Eur, Torrino, Tintoretto",Eur,https://www.immobiliare.it/annunci/129730576/
+134133403,"Bilocale via dei Banchi Nuovi, Via Giulia, Roma",1100.0,33 m²,2,1,S,,41.8995,12.4676,Centro Storico,Via Giulia,https://www.immobiliare.it/annunci/134133403/
+106682045,"Trilocale via Dei Capasso  50, Pisana - Bravetta, Roma",1500.0,105 m²,3,2,R,True,41.8839,12.4257,"Casetta Mattei, Pisana, Bravetta",Pisana - Bravetta,https://www.immobiliare.it/annunci/106682045/
+133791216,"Appartamento piazza dell'Orologio, Via Giulia, Roma",4000.0,170 m²,5,2,3,True,41.8991,12.4682,Centro Storico,Via Giulia,https://www.immobiliare.it/annunci/133791216/
+133285650,"Quadrilocale via Alcamo, Villa Fiorelli, Roma",2800.0,110 m²,4,2,3,True,41.8863,12.524,"Re di Roma, San Giovanni",Villa Fiorelli,https://www.immobiliare.it/annunci/133285650/
+133732036,"Appartamento via Virgilio Talli 170, Serpentara, Roma",1400.0,140 m²,5,2,2,True,41.965,12.5185,"Porta di Roma, Casal Boccone",Serpentara,https://www.immobiliare.it/annunci/133732036/
+134260623,"Appartamento via Fabio Massimo, Prati, Roma",4500.0,222 m²,5+,2,5,True,41.9088,12.4622,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/134260623/
+132332268,"Bilocale via Francesco Caracciolo, Cipro, Roma",2500.0,80 m²,2,1,1,True,41.9084,12.4505,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Cipro,https://www.immobiliare.it/annunci/132332268/
+100835731,"Trilocale via Giuseppe Silla 89, La Giustiniana, Roma",1350.0,83 m²,3,2,1,True,41.9879,12.4137,"Olgiata, Giustiniana",La Giustiniana,https://www.immobiliare.it/annunci/100835731/
+134818761,"Bilocale via Fratelli Ruspoli, Pinciano - Villa Ada, Roma",1650.0,70 m²,2,2,T,True,41.923,12.4973,"Parioli, Flaminio",Pinciano - Villa Ada,https://www.immobiliare.it/annunci/134818761/
+133406568,"Bilocale via dei Cappellari, Campo de' Fiori, Roma",1400.0,50 m²,2,1,R,,41.8967,12.4699,Centro Storico,Campo de' Fiori,https://www.immobiliare.it/annunci/133406568/
+134600491,"Bilocale via Ippolito Nievo, Trastevere, Roma",1550.0,51 m²,2,1,5,True,41.8789,12.4672,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134600491/
+132338578,"Bilocale via Girolamo Savonarola 3, Piazzale degli Eroi, Roma",1900.0,50 m²,2,1,5,True,41.9101,12.4517,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Piazzale degli Eroi,https://www.immobiliare.it/annunci/132338578/
+120945788,"Bilocale viale Guglielmo Marconi, Marconi, Roma",1430.0,65 m²,2,1,5,True,41.8683,12.4684,"Marconi, San Paolo",Marconi,https://www.immobiliare.it/annunci/120945788/
+134606195,"Trilocale via Val d'Ala 154, Conca d'Oro - Valli, Roma",1200.0,93 m²,3,1,2,True,41.9432,12.5155,"Talenti, Monte Sacro, Nuovo Salario",Conca d'Oro - Valli,https://www.immobiliare.it/annunci/134606195/
+131551340,"Bilocale via Felice Cavallotti 35, Monteverde Vecchio, Roma",875.0,72 m²,2,1,"T, R",True,41.8772,12.4616,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Vecchio,https://www.immobiliare.it/annunci/131551340/
+126667539,"Bilocale via Orvieto, San Giovanni, Roma",1250.0,85 m²,2,1,1,True,41.8857,12.5171,"Re di Roma, San Giovanni",San Giovanni,https://www.immobiliare.it/annunci/126667539/
+129233880,"Quadrilocale piazza Barberini, Vittorio Veneto, Roma",3800.0,186 m²,4,2,2,True,41.9039,12.4884,Centro Storico,Vittorio Veneto,https://www.immobiliare.it/annunci/129233880/
+134945411,"Trilocale via Tomba Di Nerone, Tomba di Nerone, Roma",1350.0,91 m²,3,2,2,True,41.9645,12.4408,"Cassia, San Godenzo, Grottarossa",Tomba di Nerone,https://www.immobiliare.it/annunci/134945411/
+130613862,"Trilocale via dei Monti Parioli, Parioli, Roma",2600.0,100 m²,3,2,1,True,41.9208,12.4768,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/130613862/
+133776586,"Trilocale via 20 Settembre, Repubblica, Roma",2500.0,101 m²,3,2,2,True,41.9069,12.4979,"Termini, Repubblica",Repubblica,https://www.immobiliare.it/annunci/133776586/
+131390850,"Bilocale via Giorgio Ribotta, 21, Torrino, Roma",2900.0,77 m²,2,1,23,True,41.8195,12.4577,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/131390850/
+132225318,"Bilocale via Ludovico Altieri, Gregorio VII - Piccolomini, Roma",1100.0,60 m²,2,1,4,True,41.8971,12.4317,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/132225318/
+132514372,"Bilocale via dei Giubbonari, Campo de' Fiori, Roma",2150.0,72 m²,2,1,4,True,41.8945,12.4736,Centro Storico,Campo de' Fiori,https://www.immobiliare.it/annunci/132514372/
+133180556,"Trilocale via Ticino, Trieste - Coppedè, Roma",2750.0,75 m²,3,2,1,True,41.9176,12.5047,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/133180556/
+129501244,"Trilocale viale della Grande Muraglia, Torrino, Roma",1700.0,85 m²,3,2,4,True,41.8113,12.44,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/129501244/
+133100450,"Bilocale via del Lago Terrione, Gregorio VII - Piccolomini, Roma",1500.0,45 m²,2,1,T,True,41.8952,12.4538,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/133100450/
+134467561,"Trilocale via Libero Leonardi, 193, Cinecittà, Roma",950.0,95 m²,3,2,1,True,41.8539,12.5927,"Cinecittà, Quadraro",Cinecittà,https://www.immobiliare.it/annunci/134467561/
+131276956,"Trilocale via Etruria, Re di Roma, Roma",1750.0,93 m²,3,2,3,True,41.8789,12.5137,"Re di Roma, San Giovanni",Re di Roma,https://www.immobiliare.it/annunci/131276956/
+130249638,"Bilocale via Muzio Scevola, Furio Camillo, Roma",1200.0,65 m²,2,1,7,True,41.8745,12.5272,"Appio Latino, Colli Albani",Furio Camillo,https://www.immobiliare.it/annunci/130249638/
+133856638,"Trilocale viale Spartaco, Appio Claudio - Statuario, Roma",1500.0,91 m²,3,1,1,True,41.8574,12.5562,"Appio Claudio, Capannelle",Appio Claudio - Statuario,https://www.immobiliare.it/annunci/133856638/
+133597760,"Trilocale via delle Fornaci, Gregorio VII - Piccolomini, Roma",3000.0,110 m²,3,1,T,True,41.8947,12.4575,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/133597760/
+123594013,"Trilocale via Aniene, Pinciano - Villa Ada, Roma",2700.0,93 m²,3,3,5,True,41.9117,12.497,"Parioli, Flaminio",Pinciano - Villa Ada,https://www.immobiliare.it/annunci/123594013/
+120738096,"Trilocale via Clisio, Trieste - Coppedè, Roma",2800.0,100 m²,3,1,3,True,41.9237,12.511,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/120738096/
+103021656,"Trilocale via Giorgio Vigolo, Fonte Ostiense, Roma",1200.0,80 m²,3,2,1,True,41.8052,12.464,"Eur, Torrino, Tintoretto",Fonte Ostiense,https://www.immobiliare.it/annunci/103021656/
+72395070,"Bilocale via San Godenzo 27/A, Cassia - San Godenzo, Roma",990.0,74 m²,2,1,"T, 1",True,41.9615,12.4539,"Cassia, San Godenzo, Grottarossa",Cassia - San Godenzo,https://www.immobiliare.it/annunci/72395070/
+115764099,"Monolocale via Domenico Cucchiari 48, Casal Bertone, Roma",690.0,37 m²,1,1,T,True,41.8993,12.5358,"Pigneto, San Lorenzo, Casal Bertone",Casal Bertone,https://www.immobiliare.it/annunci/115764099/
+121860722,"Trilocale piazza Barberini, Vittorio Veneto, Roma",3200.0,137 m²,3,2,1,True,41.9039,12.4885,Centro Storico,Vittorio Veneto,https://www.immobiliare.it/annunci/121860722/
+130723424,"Bilocale via Tortona, Re di Roma, Roma",1450.0,90 m²,2,2,2,True,41.8802,12.5156,"Re di Roma, San Giovanni",Re di Roma,https://www.immobiliare.it/annunci/130723424/
+133722046,"Bilocale via Camillo De Lellis, Monteverde Nuovo, Roma",1200.0,55 m²,2,1,R,True,41.8694,12.4506,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Nuovo,https://www.immobiliare.it/annunci/133722046/
+118105747,"Quadrilocale via Fedro, Medaglie d'Oro, Roma",5700.0,160 m²,4,3,1,True,41.9128,12.4467,"Balduina, Medaglie d'Oro",Medaglie d'Oro,https://www.immobiliare.it/annunci/118105747/
+93365366,"Bilocale via Tripoli 14, Africano - Villa Chigi, Roma",1000.0,55 m²,2,1,R,True,41.929,12.5246,"Salario, Trieste",Africano - Villa Chigi,https://www.immobiliare.it/annunci/93365366/
+128710922,"Quadrilocale piazza di Spagna 62, Spagna, Roma",3900.0,110 m²,4,2,3,True,41.9054,12.4824,Centro Storico,Spagna,https://www.immobiliare.it/annunci/128710922/
+134788445,"Bilocale via Berna, Torrino, Roma",1400.0,60 m²,2,1,4,True,41.8188,12.4506,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/134788445/
+116916889,"Trilocale via Marilyn Monroe, Vallerano, Roma",1750.0,75 m²,3,2,T,,41.7885,12.4696,"Castel di Leva, Vallerano, Fonte Laurentina",Vallerano,https://www.immobiliare.it/annunci/116916889/
+133542796,"Quadrilocale piazza d'Aracoeli, Colosseo - Fori Imperiali, Roma",2200.0,110 m²,4,2,2,True,41.8941,12.4815,Centro Storico,Colosseo - Fori Imperiali,https://www.immobiliare.it/annunci/133542796/
+134047923,"Trilocale piazza d'Aracoeli, Colosseo - Fori Imperiali, Roma",2500.0,90 m²,3,1,1,True,41.8941,12.4815,Centro Storico,Colosseo - Fori Imperiali,https://www.immobiliare.it/annunci/134047923/
+133176750,"Monolocale via Benedetto Torti 76, Borghesiana, Roma",850.0,46 m²,1,1,2,True,41.8654,12.6512,"Borghesiana, Finocchio, Rocca Cencia",Borghesiana,https://www.immobiliare.it/annunci/133176750/
+132098300,"Bilocale via Ludovisi, Vittorio Veneto, Roma",1500.0,61 m²,2,1,5,True,41.9069,12.4879,Centro Storico,Vittorio Veneto,https://www.immobiliare.it/annunci/132098300/
+134330679,"Trilocale via Castelfidardo 36, Castro Pretorio, Roma",2500.0,118 m²,3,2,1,True,41.907,12.5004,"Termini, Repubblica",Castro Pretorio,https://www.immobiliare.it/annunci/134330679/
+130496580,"Appartamento via Alessandro Serpieri, Euclide, Roma",3000.0,140 m²,5,2,2,True,41.9225,12.4843,"Parioli, Flaminio",Euclide,https://www.immobiliare.it/annunci/130496580/
+129712450,"Monolocale via Eustachio Sebastiani 20, Monteverde Vecchio, Roma",750.0,40 m²,1,1,T,,41.8799,12.4555,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Vecchio,https://www.immobiliare.it/annunci/129712450/
+129239790,"Appartamento via Calabria, Sallustiano, Roma",4600.0,240 m²,5+,1,1,True,41.9099,12.4976,Centro Storico,Sallustiano,https://www.immobiliare.it/annunci/129239790/
+134634963,"Bilocale via della Camilluccia, Camilluccia - Farnesina, Roma",950.0,65 m²,2,1,1,True,41.9325,12.4444,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/134634963/
+132121330,"Monolocale via Benedetto Torti 76, Borghesiana, Roma",1000.0,32 m²,1,1,1,True,41.8654,12.6512,"Borghesiana, Finocchio, Rocca Cencia",Borghesiana,https://www.immobiliare.it/annunci/132121330/
+132123496,"Monolocale via Benedetto Torti 76, Borghesiana, Roma",750.0,33 m²,1,1,2,True,41.8654,12.6512,"Borghesiana, Finocchio, Rocca Cencia",Borghesiana,https://www.immobiliare.it/annunci/132123496/
+134935095,"Monolocale via dei Barbieri, Largo Argentina, Roma",1300.0,30 m²,1,1,T,,41.8952,12.4757,Centro Storico,Largo Argentina,https://www.immobiliare.it/annunci/134935095/
+134379927,"Bilocale via Giuseppe Mangili, Parioli, Roma",2300.0,101 m²,2,1,2,True,41.9192,12.4823,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/134379927/
+133796422,"Appartamento piazza Navona, Piazza Navona, Roma",7500.0,260 m²,5+,3+,5,True,41.8978,12.4732,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/133796422/
+128803858,"Appartamento via Bruxelles, Pinciano - Villa Ada, Roma",8500.0,570 m²,5+,3+,S - T,True,41.9233,12.4997,"Parioli, Flaminio",Pinciano - Villa Ada,https://www.immobiliare.it/annunci/128803858/
+134677567,"Bilocale via di Monte Fiore, Trastevere, Roma",1500.0,50 m²,2,1,2,,41.889,12.4748,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134677567/
+134909311,"Appartamento via della Pace, Piazza Navona, Roma",7500.0,260 m²,5+,3+,5,True,41.8993,12.4712,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/134909311/
+134944765,"Quadrilocale via Fulcieri Paulucci de' Calboli 9, Mazzini - Delle Vittorie, Roma",3200.0,147 m²,4,2,1,True,41.9166,12.4618,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/134944765/
+133836882,"Bilocale via San Lucio 23, Gregorio VII - Piccolomini, Roma",1500.0,56 m²,2,1,T,True,41.8931,12.4423,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/133836882/
+134555061,"Trilocale via Alberto Tallone, La Storta, Roma",1000.0,90 m²,3,2,2,True,42.0177,12.3414,"Olgiata, Giustiniana",La Storta,https://www.immobiliare.it/annunci/134555061/
+134797755,"Quadrilocale piazzale delle Belle Arti, Flaminio, Roma",2200.0,121 m²,4,2,1,True,41.9188,12.472,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/134797755/
+133776208,"Bilocale via Giuseppe Mangili, Parioli, Roma",2300.0,101 m²,2,1,2,True,41.9192,12.4823,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/133776208/
+133819386,"Bilocale via Emilio Morosini, Trastevere, Roma",1600.0,68 m²,2,2,2,True,41.8857,12.4713,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/133819386/
+93251714,"Trilocale viale Eritrea, Africano - Villa Chigi, Roma",1900.0,80 m²,3,2,4,True,41.9252,12.5157,"Salario, Trieste",Africano - Villa Chigi,https://www.immobiliare.it/annunci/93251714/
+132530014,"Bilocale ottimo stato, primo piano, Trevi, Roma",2490.0,80 m²,2,1,1,,41.9007,12.4849,Centro Storico,Trevi,https://www.immobiliare.it/annunci/132530014/
+130715848,"Quadrilocale via Valentino Mazzola, Roma 70, Roma",1450.0,131 m²,4,2,8,True,41.8317,12.5114,"Cecchignola, Fonte Meravigliosa",Roma 70,https://www.immobiliare.it/annunci/130715848/
+132406072,"Quadrilocale Lungomare Duilio, Ostia Levante, Roma",1190.0,110 m²,4,1,3,,41.723,12.2944,"Lido di Ostia, Ostia Antica, Castel Fusano",Ostia Levante,https://www.immobiliare.it/annunci/132406072/
+134388555,"Bilocale via Federico Zuccari 2a, San Saba - Caracalla, Roma",1800.0,98 m²,2,1,T,,41.8781,12.4848,"Aventino, San Saba, Caracalla",San Saba - Caracalla,https://www.immobiliare.it/annunci/134388555/
+125878877,"Trilocale viale della Grande Muraglia, Torrino, Roma",1600.0,85 m²,3,2,2,True,41.8103,12.4394,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/125878877/
+129506478,"Trilocale via del Babuino, Piazza del Popolo, Roma",1700.0,75 m²,3,1,T,True,41.9083,12.4792,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/129506478/
+133914717,"Appartamento piazza Navona, Piazza Navona, Roma",7500.0,260 m²,5+,3+,5,True,41.8978,12.4732,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/133914717/
+133406922,"Trilocale via Corrado Parona, 89, Castel di Leva, Roma",1400.0,130 m²,3,2,T,,41.7657,12.5197,"Castel di Leva, Vallerano, Fonte Laurentina",Castel di Leva,https://www.immobiliare.it/annunci/133406922/
+134944639,"Appartamento via Quinzio Atta, Balduina, Roma",2800.0,170 m²,5,3,2,True,41.9223,12.4413,"Balduina, Medaglie d'Oro",Balduina,https://www.immobiliare.it/annunci/134944639/
+134569235,"Bilocale piazza Barberini, Vittorio Veneto, Roma",2000.0,64 m²,2,1,4,True,41.9039,12.4884,Centro Storico,Vittorio Veneto,https://www.immobiliare.it/annunci/134569235/
+134129111,"Bilocale via Umberto Moricca, Baldo degli Ubaldi, Roma",1150.0,76 m²,2,1,2,True,41.902,12.4359,"Gregorio VII, Baldo degli Ubaldi",Baldo degli Ubaldi,https://www.immobiliare.it/annunci/134129111/
+129132570,"Appartamento vicolo Domizio, Piazza Navona, Roma",9000.0,400 m²,5+,3+,Su più livelli,,41.9003,12.4681,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/129132570/
+134797833,"Bilocale via del Babuino, Piazza del Popolo, Roma",1700.0,75 m²,2,1,T,True,41.9083,12.4792,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/134797833/
+133290460,"Trilocale via Bolsena, Ponte Milvio, Roma",2650.0,146 m²,3,2,4,True,41.9386,12.4672,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Ponte Milvio,https://www.immobiliare.it/annunci/133290460/
+133552940,"Appartamento piazza Farnese, Campo de' Fiori, Roma",9500.0,350 m²,5+,3,3,True,41.8949,12.4711,Centro Storico,Campo de' Fiori,https://www.immobiliare.it/annunci/133552940/
+134591333,"Trilocale via Bolsena, Ponte Milvio, Roma",2650.0,140 m²,3,2,4,True,41.9386,12.4672,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Ponte Milvio,https://www.immobiliare.it/annunci/134591333/
+129502164,"Quadrilocale via Giovanni Botero, Colli Albani, Roma",1900.0,100 m²,4,1,1,True,41.8707,12.5267,"Appio Latino, Colli Albani",Colli Albani,https://www.immobiliare.it/annunci/129502164/
+118076095,"Appartamento via Fedro, Medaglie d'Oro, Roma",7000.0,175 m²,5+,3,1,True,41.9128,12.4467,"Balduina, Medaglie d'Oro",Medaglie d'Oro,https://www.immobiliare.it/annunci/118076095/
+113555019,"Trilocale Circonvallazione Nomentana, Bologna, Roma",1600.0,109 m²,3,2,5,True,41.9195,12.5269,"Bologna, Policlinico",Bologna,https://www.immobiliare.it/annunci/113555019/
+134634771,"Trilocale via di San Giovanni in Laterano, Colosseo - Fori Imperiali, Roma",2800.0,113 m²,3,2,3,True,41.8886,12.4991,Centro Storico,Colosseo - Fori Imperiali,https://www.immobiliare.it/annunci/134634771/
+133437078,"Appartamento via dei Colli della Farnesina 144, Camilluccia - Farnesina, Roma",4500.0,225 m²,5+,3,2,True,41.9416,12.4576,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/133437078/
+132593514,"Trilocale piazza Alessandria 22, Salario - Porta Pia, Roma",2100.0,110 m²,3,2,4,True,41.9112,12.5011,"Salario, Trieste",Salario - Porta Pia,https://www.immobiliare.it/annunci/132593514/
+134576839,"Bilocale via Giovanni da Castel Bolognese, Trastevere, Roma",1250.0,55 m²,2,1,2,True,41.8748,12.4685,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134576839/
+134647119,"Bilocale via Giovanni da Castel Bolognese, Trastevere, Roma",1250.0,55 m²,2,1,2,True,41.8748,12.4685,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134647119/
+134576903,"Appartamento via Elio Stilone, Appio Claudio - Statuario, Roma",2200.0,110 m²,5,2,1,True,41.8546,12.5652,"Appio Claudio, Capannelle",Appio Claudio - Statuario,https://www.immobiliare.it/annunci/134576903/
+78516565,"Trilocale viale viale della Grande Muraglia, Torrino, Roma",1800.0,84 m²,3,2,"S, 4",True,41.8188,12.4518,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/78516565/
+132714612,"Bilocale via Ugo De Carolis, Balduina, Roma",1200.0,73 m²,2,1,2,True,41.9172,12.4392,"Balduina, Medaglie d'Oro",Balduina,https://www.immobiliare.it/annunci/132714612/
+133462980,"Bilocale via Pandosia, San Giovanni, Roma",1300.0,63 m²,2,1,8,True,41.8799,12.5044,"Re di Roma, San Giovanni",San Giovanni,https://www.immobiliare.it/annunci/133462980/
+134467421,"Appartamento via Elio Stilone, Appio Claudio - Statuario, Roma",2200.0,110 m²,5,2,1,True,41.8546,12.5652,"Appio Claudio, Capannelle",Appio Claudio - Statuario,https://www.immobiliare.it/annunci/134467421/
+134446305,"Appartamento via Elio Stilone, Appio Claudio - Statuario, Roma",2200.0,110 m²,5,2,1,True,41.8546,12.5652,"Appio Claudio, Capannelle",Appio Claudio - Statuario,https://www.immobiliare.it/annunci/134446305/
+134467439,"Trilocale piazza Adele Zoagli Mameli, San Paolo, Roma",1800.0,110 m²,3,2,5,True,41.8562,12.4883,"Marconi, San Paolo",San Paolo,https://www.immobiliare.it/annunci/134467439/
+124217541,"Appartamento via Prenestina 1083, Torre Angela, Roma",,250 m²,5+,3,T,,41.8929,12.6212,"Ponte di Nona, Torre Angela",Torre Angela,https://www.immobiliare.it/annunci/124217541/
+134786243,"Bilocale via Roccaporena 51, Fleming, Roma",1100.0,55 m²,2,1,2,True,41.9447,12.4747,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Fleming,https://www.immobiliare.it/annunci/134786243/
+134446349,"Bilocale via Giovanni da Castel Bolognese, Trastevere, Roma",1250.0,55 m²,2,1,2,True,41.8748,12.4685,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134446349/
+96250926,"Bilocale via Tiburtina 602, Casal Bruciato, Roma",800.0,40 m²,2,1,8,True,41.9085,12.5445,"Monti Tiburtini, Pietralata",Casal Bruciato,https://www.immobiliare.it/annunci/96250926/
+129983080,"Bilocale via Brisbane 33, Porta di Roma, Roma",800.0,72 m²,2,1,2,,41.971,12.5476,"Porta di Roma, Casal Boccone",Porta di Roma,https://www.immobiliare.it/annunci/129983080/
+133601160,"Trilocale via dell'Osteria del Finocchio, Borghesiana, Roma",700.0,89 m²,3,1,1,,41.855,12.6757,"Borghesiana, Finocchio, Rocca Cencia",Borghesiana,https://www.immobiliare.it/annunci/133601160/
+133484024,"Trilocale via di Villa Ada 57, Trieste - Coppedè, Roma",1250.0,85 m²,3,1,T,,41.9245,12.5057,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/133484024/
+134594535,"Appartamento via Bertoloni 1, Parioli, Roma",4900.0,200 m²,5,3,R,True,41.9207,12.4897,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/134594535/
+134368289,"Bilocale via degli Spagnoli, Montecitorio, Roma",1600.0,50 m²,2,1,3,True,41.901,12.4756,Centro Storico,Montecitorio,https://www.immobiliare.it/annunci/134368289/
+134446261,"Trilocale piazza Adele Zoagli Mameli, San Paolo, Roma",1800.0,110 m²,3,2,5,True,41.8562,12.4883,"Marconi, San Paolo",San Paolo,https://www.immobiliare.it/annunci/134446261/
+105768419,"Bilocale via Don Tonino Bello 95, Ponte di Nona, Roma",700.0,62 m²,2,1,3,True,41.9047,12.667,"Ponte di Nona, Torre Angela",Ponte di Nona,https://www.immobiliare.it/annunci/105768419/
+125286673,"Trilocale via Ugo De Carolis, Balduina, Roma",1600.0,105 m²,3,2,2,True,41.9181,12.4388,"Balduina, Medaglie d'Oro",Balduina,https://www.immobiliare.it/annunci/125286673/
+116916935,"Appartamento via Boncompagni, Sallustiano, Roma",4500.0,185 m²,5,3,2,True,41.9083,12.4934,Centro Storico,Sallustiano,https://www.immobiliare.it/annunci/116916935/
+133528562,"Trilocale via Antonio Silvani, 32, Nuovo Salario, Roma",1300.0,88 m²,3,1,1,True,41.9498,12.519,"Talenti, Monte Sacro, Nuovo Salario",Nuovo Salario,https://www.immobiliare.it/annunci/133528562/
+134576967,"Trilocale piazza Adele Zoagli Mameli, San Paolo, Roma",1800.0,110 m²,3,2,5,True,41.8562,12.4883,"Marconi, San Paolo",San Paolo,https://www.immobiliare.it/annunci/134576967/
+130667666,"Bilocale via Grumes, Infernetto, Roma",800.0,42 m²,2,1,2,True,41.7292,12.3622,"Axa, Casal Palocco, Infernetto",Infernetto,https://www.immobiliare.it/annunci/130667666/
+128193778,"Trilocale piazza San Giovanni Bosco 86, Cinecittà, Roma",1400.0,105 m²,3,1,7,True,41.8595,12.5632,"Cinecittà, Quadraro",Cinecittà,https://www.immobiliare.it/annunci/128193778/
+95378504,"Bilocale via della Stelletta, Montecitorio, Roma",1550.0,45 m²,2,1,3,True,41.9016,12.4756,Centro Storico,Montecitorio,https://www.immobiliare.it/annunci/95378504/
+133512352,"Bilocale via anapo 29, Trieste - Coppedè, Roma",1500.0,73 m²,2,1,R,True,41.9246,12.5081,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/133512352/
+77025932,"Monolocale viale viale della Grande Muraglia, Torrino, Roma",900.0,35 m²,1,1,T,True,41.8188,12.4518,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/77025932/
+52391879,"Trilocale via Basento, Salario - Porta Pia, Roma",2200.0,110 m²,3,2,4,True,41.9155,12.4977,"Salario, Trieste",Salario - Porta Pia,https://www.immobiliare.it/annunci/52391879/
+134543501,"Bilocale via del Pie' di Marmo 31, Pantheon, Roma",1550.0,50 m²,2,1,1,,41.8976,12.4791,Centro Storico,Pantheon,https://www.immobiliare.it/annunci/134543501/
+133010376,"Bilocale via di Valle della Muletta, La Storta, Roma",1000.0,75 m²,2,1,1,,42.0104,12.3677,"Olgiata, Giustiniana",La Storta,https://www.immobiliare.it/annunci/133010376/
+131996596,"Bilocale via Giovanni Battista Lorenzi 29, La Storta, Roma",700.0,72 m²,2,1,T,,42.0131,12.3831,"Olgiata, Giustiniana",La Storta,https://www.immobiliare.it/annunci/131996596/
+134899495,"Trilocale via Sambucuccio d'Alando, Bologna, Roma",1800.0,123 m²,3,2,2,True,41.9125,12.5217,"Bologna, Policlinico",Bologna,https://www.immobiliare.it/annunci/134899495/
+133515892,"Appartamento via Odoardo Beccari, San Saba - Caracalla, Roma",3000.0,150 m²,5,2,2,,41.8717,12.494,"Aventino, San Saba, Caracalla",San Saba - Caracalla,https://www.immobiliare.it/annunci/133515892/
+123307811,"Bilocale via della Martinica 127, Ostia Ponente, Roma",800.0,65 m²,2,1,4,True,41.7407,12.2604,"Lido di Ostia, Ostia Antica, Castel Fusano",Ostia Ponente,https://www.immobiliare.it/annunci/123307811/
+134936139,"Bilocale via Michele Amari, Appio Latino, Roma",1000.0,60 m²,2,1,R,,41.8748,12.5151,"Appio Latino, Colli Albani",Appio Latino,https://www.immobiliare.it/annunci/134936139/
+134669577,"Quadrilocale piazza Adele Zoagli Mameli, San Paolo, Roma",1800.0,115 m²,4,2,5,True,41.8562,12.4883,"Marconi, San Paolo",San Paolo,https://www.immobiliare.it/annunci/134669577/
+117756783,"Bilocale via Ugo De Carolis, Balduina, Roma",900.0,53 m²,2,1,S,True,41.9172,12.4392,"Balduina, Medaglie d'Oro",Balduina,https://www.immobiliare.it/annunci/117756783/
+133998501,"Trilocale via del Casale Strozzi, Piazzale degli Eroi, Roma",2200.0,108 m²,3,2,T,True,41.9166,12.4539,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Piazzale degli Eroi,https://www.immobiliare.it/annunci/133998501/
+133191396,"Quadrilocale via delle Carrozze, Spagna, Roma",3900.0,135 m²,4,3,3,True,41.9058,12.4806,Centro Storico,Spagna,https://www.immobiliare.it/annunci/133191396/
+134384443,"Bilocale via della Scala, Trastevere, Roma",1700.0,47 m²,2,1,T,,41.891,12.4683,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134384443/
+134858951,"Bilocale via del Pie' di Marmo 31, Pantheon, Roma",1550.0,50 m²,2,1,1,,41.8976,12.4791,Centro Storico,Pantheon,https://www.immobiliare.it/annunci/134858951/
+126374053,"Appartamento vicolo della Pace, Piazza Navona, Roma",5000.0,180 m²,5,2,1,True,41.8999,12.4721,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/126374053/
+133654464,"Bilocale via dei Portoghesi, Montecitorio, Roma",3000.0,70 m²,2,1,T,,41.9017,12.4746,Centro Storico,Montecitorio,https://www.immobiliare.it/annunci/133654464/
+132460814,"Bilocale via delle Terme di Tito 92, Colle Oppio, Roma",1450.0,50 m²,2,1,1,True,41.8921,12.4932,Centro Storico,Colle Oppio,https://www.immobiliare.it/annunci/132460814/
+134576909,"Bilocale via Giovanni da Castel Bolognese, Trastevere, Roma",1250.0,55 m²,2,1,2,True,41.8748,12.4685,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134576909/
+134647111,"Appartamento via Elio Stilone, Appio Claudio - Statuario, Roma",2200.0,110 m²,5,2,1,True,41.8546,12.5652,"Appio Claudio, Capannelle",Appio Claudio - Statuario,https://www.immobiliare.it/annunci/134647111/
+129273772,"Appartamento piazza della Pigna, Pantheon, Roma",,256 m²,5+,3,5,True,41.8971,12.478,Centro Storico,Pantheon,https://www.immobiliare.it/annunci/129273772/
+134936399,"Trilocale via Guglielmo Calderini, Flaminio, Roma",1750.0,96 m²,3,1,3,True,41.9307,12.4665,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/134936399/
+77265908,"Monolocale via Trionfale, Balduina, Roma",800.0,30 m²,1,1,6,True,41.9245,12.4479,"Balduina, Medaglie d'Oro",Balduina,https://www.immobiliare.it/annunci/77265908/
+133760062,"Appartamento viale Regina Margherita, Trieste - Coppedè, Roma",7500.0,376 m²,5+,3+,"2, 4",True,41.9163,12.5026,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/133760062/
+132639066,"Bilocale via Anagnina, 501, Morena, Roma",1000.0,60 m²,2,1,T,,41.8084,12.6285,"Anagnina, Romanina, Tor Vergata",Morena,https://www.immobiliare.it/annunci/132639066/
+134959727,"Bilocale via Amsterdam, Torrino, Roma",1400.0,67 m²,2,2,T,True,41.8224,12.4485,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/134959727/
+134998699,"Appartamento via Giuseppe Dessì, Ardeatino - Montagnola, Roma",1500.0,110 m²,5,2,2,True,41.8428,12.4875,"Appia Pignatelli, Ardeatino, Montagnola",Ardeatino - Montagnola,https://www.immobiliare.it/annunci/134998699/
+133631330,"Bilocale via del Pastore Faustolo 7, Furio Camillo, Roma",1300.0,50 m²,2,1,R,True,41.875,12.5253,"Appio Latino, Colli Albani",Furio Camillo,https://www.immobiliare.it/annunci/133631330/
+130991660,"Quadrilocale via Borgorose 23, Tomba di Nerone, Roma",2800.0,141 m²,4,2,4,True,41.9661,12.446,"Cassia, San Godenzo, Grottarossa",Tomba di Nerone,https://www.immobiliare.it/annunci/130991660/
+133499628,"Bilocale via dei Coronari, Piazza Navona, Roma",,80 m²,2,1,5,True,41.9005,12.4701,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/133499628/
+132465746,"Bilocale via Nicola Fabrizi 1, Trastevere, Roma",3000.0,78 m²,2,2,2,True,41.8874,12.4661,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/132465746/
+131460254,"Appartamento piazza Stefano Jacini 5, Vigna Clara - Vigna Stelluti, Roma",5000.0,179 m²,5,2,7,True,41.9493,12.4654,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/131460254/
+129571600,"Trilocale via Carlo Muscetta, Bufalotta, Roma",1300.0,109 m²,3,2,2,True,41.9821,12.5586,"Bufalotta, Casal Monastero, Settebagni",Bufalotta,https://www.immobiliare.it/annunci/129571600/
+122671726,"Trilocale via Seneca, Balduina, Roma",1450.0,110 m²,3,2,2,True,41.9213,12.4441,"Balduina, Medaglie d'Oro",Balduina,https://www.immobiliare.it/annunci/122671726/
+108764163,"Quadrilocale via Alberto Cadlolo 28, Medaglie d'Oro, Roma",2150.0,158 m²,4,2,"S, T, 2",True,41.9224,12.447,"Balduina, Medaglie d'Oro",Medaglie d'Oro,https://www.immobiliare.it/annunci/108764163/
+131628238,"Trilocale via San Godenzo 106, Cassia - San Godenzo, Roma",2200.0,107 m²,3,2,2,True,41.9634,12.4551,"Cassia, San Godenzo, Grottarossa",Cassia - San Godenzo,https://www.immobiliare.it/annunci/131628238/
+132909848,"Appartamento viale Regina Margherita, Policlinico, Roma",3500.0,199 m²,5+,3,2,True,41.9101,12.5098,"Bologna, Policlinico",Policlinico,https://www.immobiliare.it/annunci/132909848/
+129748982,"Quadrilocale via Michelangelo Schipa 20, Appio Latino, Roma",2000.0,145 m²,4,2,2,True,41.8687,12.5203,"Appio Latino, Colli Albani",Appio Latino,https://www.immobiliare.it/annunci/129748982/
+127985046,"Monolocale via della Camilluccia 180, Camilluccia - Farnesina, Roma",850.0,31 m²,1,1,4,True,41.9358,12.4435,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/127985046/
+106679087,"Trilocale via Francesco Massi, Monteverde Vecchio, Roma",1300.0,116 m²,3,1,3,True,41.8733,12.4605,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Vecchio,https://www.immobiliare.it/annunci/106679087/
+128244300,"Bilocale via Vittorio Veneto, Vittorio Veneto, Roma",1800.0,71 m²,2,1,3,True,41.9065,12.4902,Centro Storico,Vittorio Veneto,https://www.immobiliare.it/annunci/128244300/
+128206458,"Monolocale via Limbiate 66, Ottavia, Roma",650.0,35 m²,1,1,T,,41.947,12.3896,"Trionfale, Monte Mario, Ottavia",Ottavia,https://www.immobiliare.it/annunci/128206458/
+84783204,"Quadrilocale viale Giorgio Ribotta, Torrino, Roma",8000.0,210 m²,4,3,20,True,41.8199,12.4572,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/84783204/
+134557683,"Trilocale piazza di Santa Maria Liberatrice, Testaccio, Roma",1765.0,96 m²,3,1,3,True,41.8799,12.4753,"Testaccio, Trastevere",Testaccio,https://www.immobiliare.it/annunci/134557683/
+134390243,"Trilocale via Cola di Rienzo, Prati, Roma",2380.0,68 m²,3,1,6,True,41.9079,12.4648,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/134390243/
+133727974,"Monolocale via Dionigi Periegete 5, Pigneto, Roma",700.0,35 m²,1,1,T,,41.8855,12.5353,"Pigneto, San Lorenzo, Casal Bertone",Pigneto,https://www.immobiliare.it/annunci/133727974/
+131554558,"Trilocale viale di Trastevere 173, Trastevere, Roma",3000.0,108 m²,3,2,3,True,41.8833,12.4694,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/131554558/
+132697138,"Bilocale via Luigi Rizzo  38, Cipro, Roma",1700.0,45 m²,2,1,1,True,41.9082,12.445,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Cipro,https://www.immobiliare.it/annunci/132697138/
+134376801,"Trilocale via Lucrezio Caro, Prati, Roma",1500.0,55 m²,3,1,5,True,41.9075,12.4698,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/134376801/
+133434916,"Appartamento via dell'Acqua Vergine 223, Ponte di Nona, Roma",1450.0,161 m²,5,3,1,,41.8954,12.6259,"Ponte di Nona, Torre Angela",Ponte di Nona,https://www.immobiliare.it/annunci/133434916/
+131391528,"Bilocale via Giulia 98, Via Giulia, Roma",1600.0,60 m²,2,1,1,,41.8986,12.466,Centro Storico,Via Giulia,https://www.immobiliare.it/annunci/131391528/
+121386148,"Bilocale via dei Santi Quattro, Colosseo - Fori Imperiali, Roma",3500.0,80 m²,2,1,T,,41.8886,12.4983,Centro Storico,Colosseo - Fori Imperiali,https://www.immobiliare.it/annunci/121386148/
+133854112,"Trilocale via Leonida Repaci 12, Bufalotta, Roma",1200.0,100 m²,3,2,1,True,41.9805,12.5536,"Bufalotta, Casal Monastero, Settebagni",Bufalotta,https://www.immobiliare.it/annunci/133854112/
+134084399,"Bilocale via Santamaura  76, Cipro, Roma",1700.0,70 m²,2,1,4,True,41.909,12.4536,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Cipro,https://www.immobiliare.it/annunci/134084399/
+131251870,"Trilocale via della Camilluccia 375, Camilluccia - Farnesina, Roma",2650.0,125 m²,3,2,T,True,41.9402,12.4441,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/131251870/
+126788057,"Trilocale via Pablo Neruda, Ardeatino - Montagnola, Roma",1225.0,83 m²,3,1,4,True,41.8403,12.4973,"Appia Pignatelli, Ardeatino, Montagnola",Ardeatino - Montagnola,https://www.immobiliare.it/annunci/126788057/
+134076871,"Appartamento via Cerzeto 40, Anagnina, Roma",1550.0,160 m²,5,2,1,,41.835,12.6007,"Anagnina, Romanina, Tor Vergata",Anagnina,https://www.immobiliare.it/annunci/134076871/
+66509727,"Trilocale vicolo del Giglio 20, Campo de' Fiori, Roma",1700.0,76 m²,3,2,3,,41.8949,12.4719,Centro Storico,Campo de' Fiori,https://www.immobiliare.it/annunci/66509727/
+134371679,"Bilocale via Fontanellato, Ardeatino - Montagnola, Roma",1200.0,80 m²,2,1,5,True,41.8474,12.4844,"Appia Pignatelli, Ardeatino, Montagnola",Ardeatino - Montagnola,https://www.immobiliare.it/annunci/134371679/
+134960063,"Trilocale via fratelli poggini 84, Giardinetti, Roma",450.0,100 m²,3,1,3,True,41.8584,12.6064,"Anagnina, Romanina, Tor Vergata",Giardinetti,https://www.immobiliare.it/annunci/134960063/
+134665779,"Quadrilocale via dell'Orsa Minore, Torrino, Roma",1850.0,117 m²,4,2,6,True,41.8122,12.4465,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/134665779/
+134511141,"Appartamento via Trionfale 6812, Gemelli - Pineta Sacchetti, Roma",2300.0,172 m²,5+,3,"R, 2",True,41.9336,12.4405,"Trionfale, Monte Mario, Ottavia",Gemelli - Pineta Sacchetti,https://www.immobiliare.it/annunci/134511141/
+129571568,"Quadrilocale via Carlo Muscetta, Bufalotta, Roma",1400.0,132 m²,4,2,2,True,41.9821,12.5586,"Bufalotta, Casal Monastero, Settebagni",Bufalotta,https://www.immobiliare.it/annunci/129571568/
+129494968,"Trilocale via Giacomo Marcocchia, Fonte Meravigliosa, Roma",1500.0,119 m²,3,2,"S, 5",True,41.8243,12.5116,"Cecchignola, Fonte Meravigliosa",Fonte Meravigliosa,https://www.immobiliare.it/annunci/129494968/
+127623430,"Trilocale via Guglielmo Mengarini 91, Portuense, Roma",1100.0,86 m²,3,1,2,True,41.862,12.4578,"Portuense, Villa Bonelli",Portuense,https://www.immobiliare.it/annunci/127623430/
+132370864,"Trilocale via Chiusi, Nuovo Salario, Roma",1300.0,72 m²,3,2,T,True,41.951,12.5123,"Talenti, Monte Sacro, Nuovo Salario",Nuovo Salario,https://www.immobiliare.it/annunci/132370864/
+134787397,"Quadrilocale piazza in Piscinula, Trastevere, Roma",4700.0,193 m²,4,3,3,,41.8892,12.4767,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/134787397/
+134336497,"Appartamento via Alberto Caroncini 43, Parioli, Roma",3250.0,190 m²,5+,3,3,True,41.9288,12.4876,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/134336497/
+133804062,"Trilocale via Di Porta Pinciana, Vittorio Veneto, Roma",3800.0,122 m²,3,3,S,True,41.909,12.4881,Centro Storico,Vittorio Veneto,https://www.immobiliare.it/annunci/133804062/
+132460894,"Appartamento via Fabio Massimo 57, Prati, Roma",3000.0,166 m²,5,2,1,True,41.9086,12.4622,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/132460894/
+95243834,"Bilocale corso Trieste 149, Trieste - Coppedè, Roma",1650.0,87 m²,2,1,6,True,41.923,12.5117,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/95243834/
+132461316,"Bilocale via Giuseppe Sinopoli 55, Appio Claudio - Statuario, Roma",1100.0,55 m²,2,2,1 - 2,,41.8374,12.5561,"Appio Claudio, Capannelle",Appio Claudio - Statuario,https://www.immobiliare.it/annunci/132461316/
+125344259,"Trilocale piazza dei Prati degli Strozzi 20, Mazzini - Delle Vittorie, Roma",2290.0,95 m²,3,2,4,True,41.9146,12.455,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/125344259/
+131191930,"Bilocale via Labicana 29, Colle Oppio, Roma",2400.0,60 m²,2,1,1,,41.8892,12.5006,Centro Storico,Colle Oppio,https://www.immobiliare.it/annunci/131191930/
+134409517,"Bilocale via Francesco Pericoli, Tomba di Nerone, Roma",1100.0,55 m²,2,1,2,True,41.9673,12.4552,"Cassia, San Godenzo, Grottarossa",Tomba di Nerone,https://www.immobiliare.it/annunci/134409517/
+127556752,"Quadrilocale via di Donna Olimpia 218, Monteverde Nuovo, Roma",3500.0,160 m²,4,3,1,True,41.8745,12.4554,"Monteverde, Gianicolense, Colli Portuensi, Casaletto",Monteverde Nuovo,https://www.immobiliare.it/annunci/127556752/
+133602500,"Appartamento via Giulia, Via Giulia, Roma",8000.0,314 m²,5+,3+,3,True,41.8993,12.4652,Centro Storico,Via Giulia,https://www.immobiliare.it/annunci/133602500/
+125798211,"Appartamento via Saverio Mercadante 4, Parioli, Roma",10000.0,200 m²,5+,3+,T,,41.9174,12.4932,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/125798211/
+134851075,"Bilocale via Piemonte, Vittorio Veneto, Roma",1350.0,50 m²,2,1,T,True,41.9097,12.4933,Centro Storico,Vittorio Veneto,https://www.immobiliare.it/annunci/134851075/
+134929501,"Bilocale via Salemi 53, Borghesiana, Roma",850.0,67 m²,2,1,1,True,41.8656,12.6522,"Borghesiana, Finocchio, Rocca Cencia",Borghesiana,https://www.immobiliare.it/annunci/134929501/
+133818794,"Appartamento via Cassia 900 ,, Tomba di Nerone, Roma",1900.0,140 m²,5,3,1,True,41.9703,12.4361,"Cassia, San Godenzo, Grottarossa",Tomba di Nerone,https://www.immobiliare.it/annunci/133818794/
+123145367,"Appartamento via Giovanni Fabbroni 24, Cassia - San Godenzo, Roma",4300.0,235 m²,5,3+,"S, 3",True,41.9513,12.47,"Cassia, San Godenzo, Grottarossa",Cassia - San Godenzo,https://www.immobiliare.it/annunci/123145367/
+86287678,"Bilocale via dei Banchi Nuovi, Via Giulia, Roma",1650.0,61 m²,2,1,4,,41.8995,12.4676,Centro Storico,Via Giulia,https://www.immobiliare.it/annunci/86287678/
+129788616,"Trilocale via Angelo Brunetti, Piazza del Popolo, Roma",3000.0,93 m²,3,1,4,True,41.9092,12.4755,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/129788616/
+130515074,"Quadrilocale via Giacinta Pezzana, Parioli, Roma",2200.0,130 m²,4,2,2,True,41.9319,12.4933,"Parioli, Flaminio",Parioli,https://www.immobiliare.it/annunci/130515074/
+123193483,"Bilocale via Labicana, Colle Oppio, Roma",1400.0,50 m²,2,1,4,True,41.8898,12.4989,Centro Storico,Colle Oppio,https://www.immobiliare.it/annunci/123193483/
+132921600,"Trilocale via di Monte Savello, Ghetto - Portico d'Ottavia, Roma",2600.0,100 m²,3,1,"R, 1",,41.8914,12.4791,Centro Storico,Ghetto - Portico d'Ottavia,https://www.immobiliare.it/annunci/132921600/
+130638322,"Trilocale via di Parione, Piazza Navona, Roma",3250.0,100 m²,3,2,3,True,41.8988,12.4709,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/130638322/
+130052240,"Bilocale via della Camilluccia 180, Camilluccia - Farnesina, Roma",950.0,40 m²,2,1,4,True,41.9358,12.4435,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/130052240/
+119423739,"Quadrilocale via di Prato Falcone, Mazzini - Delle Vittorie, Roma",,150 m²,4,2,2,,41.9251,12.4576,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/119423739/
+128620620,"Trilocale viale degli Ammiragli, Cipro, Roma",1580.0,90 m²,3,1,6,True,41.9051,12.4453,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Cipro,https://www.immobiliare.it/annunci/128620620/
+134898317,"Bilocale viale Eritrea, Africano - Villa Chigi, Roma",1500.0,65 m²,2,1,R,True,41.9278,12.5156,"Salario, Trieste",Africano - Villa Chigi,https://www.immobiliare.it/annunci/134898317/
+133824798,"Bilocale via dei Gozzadini, Gregorio VII - Piccolomini, Roma",1350.0,52 m²,2,1,3,True,41.8958,12.4352,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/133824798/
+130652610,"Bilocale via Angelo Bellani  22, Trastevere, Roma",1300.0,50 m²,2,1,1,,41.8729,12.4684,"Testaccio, Trastevere",Trastevere,https://www.immobiliare.it/annunci/130652610/
+123990279,"Appartamento via del corso, Piazza del Popolo, Roma",30000.0,600 m²,5+,3+,3,True,41.9094,12.4769,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/123990279/
+134906235,"Appartamento via dei Colli della Farnesina, Camilluccia - Farnesina, Roma",8000.0,358 m²,5+,3+,2,True,41.9409,12.4576,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/134906235/
+124918957,"Quadrilocale via Margutta 80, Piazza del Popolo, Roma",6600.0,106 m²,4,2,1,True,41.908,12.4802,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/124918957/
+129175976,"Bilocale via in Arcione 70, Barberini, Roma",1950.0,70 m²,2,1,3,True,41.9022,12.4861,Centro Storico,Barberini,https://www.immobiliare.it/annunci/129175976/
+134915315,"Trilocale via di Torrenova 100, Torre Angela, Roma",850.0,76 m²,3,1,1,True,41.8707,12.6172,"Ponte di Nona, Torre Angela",Torre Angela,https://www.immobiliare.it/annunci/134915315/
+131298792,"Bilocale via Rasella, Barberini, Roma",2200.0,60 m²,2,2,2,True,41.9025,12.4878,Centro Storico,Barberini,https://www.immobiliare.it/annunci/131298792/
+126462971,"Monolocale via Di Pietra, Pantheon, Roma",1500.0,28 m²,1,1,5,,41.9001,12.4805,Centro Storico,Pantheon,https://www.immobiliare.it/annunci/126462971/
+133409830,"Trilocale via Alberto Cadlolo, Medaglie d'Oro, Roma",1250.0,78 m²,3,1,1,True,41.9231,12.4472,"Balduina, Medaglie d'Oro",Medaglie d'Oro,https://www.immobiliare.it/annunci/133409830/
+132861236,"Trilocale via Tina Pica, Fidene, Roma",1030.0,83 m²,3,2,"S, 5",True,41.9694,12.5149,"Porta di Roma, Casal Boccone",Fidene,https://www.immobiliare.it/annunci/132861236/
+134344501,"Trilocale viale San Giovanni Bosco, Cinecittà, Roma",1200.0,68 m²,3,2,T,True,41.8606,12.561,"Cinecittà, Quadraro",Cinecittà,https://www.immobiliare.it/annunci/134344501/
+129123444,"Quadrilocale via Giuseppe Vaccari, Camilluccia - Farnesina, Roma",2950.0,183 m²,4,2,3,True,41.9446,12.4552,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/129123444/
+118838123,"Bilocale via del Babuino 57, Piazza del Popolo, Roma",2500.0,45 m²,2,1,1,True,41.9082,12.4794,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/118838123/
+131440092,"Appartamento piazza Stefano Jacini 5, Vigna Clara - Vigna Stelluti, Roma",5500.0,255 m²,5,3,7,True,41.9493,12.4654,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/131440092/
+134002861,"Quadrilocale via Margutta, Piazza del Popolo, Roma",4600.0,93 m²,4,2,T,,41.9093,12.4788,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/134002861/
+133688936,"Appartamento via Stefano Jacini, Vigna Clara - Vigna Stelluti, Roma",5000.0,164 m²,5,3,8,True,41.9493,12.4681,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/133688936/
+134672899,"Bilocale via del Boschetto, Monti, Roma",6000.0,110 m²,2,2,3,True,41.8968,12.4906,Centro Storico,Monti,https://www.immobiliare.it/annunci/134672899/
+132426774,"Quadrilocale piazza Testaccio, Testaccio, Roma",2700.0,140 m²,4,2,2,True,41.8797,12.4774,"Testaccio, Trastevere",Testaccio,https://www.immobiliare.it/annunci/132426774/
+134419357,"Quadrilocale piazza Tuscolo, San Giovanni, Roma",2900.0,125 m²,4,2,3,True,41.8804,12.5082,"Re di Roma, San Giovanni",San Giovanni,https://www.immobiliare.it/annunci/134419357/
+133939551,"Trilocale vicolo della Palomba, Piazza Navona, Roma",2500.0,105 m²,3,2,3,,41.9016,12.4736,Centro Storico,Piazza Navona,https://www.immobiliare.it/annunci/133939551/
+134940417,"Bilocale via Tommaso Gulli 11, Mazzini - Delle Vittorie, Roma",1450.0,80 m²,2,2,R,True,41.9148,12.4573,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/134940417/
+131471436,"Bilocale viale Vaticano 34, Borgo, Roma",1150.0,45 m²,2,1,T,True,41.9008,12.4484,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Borgo,https://www.immobiliare.it/annunci/131471436/
+126708387,"Quadrilocale via Mar della Cina, Torrino, Roma",2200.0,124 m²,4,2,2,True,41.8112,12.4358,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/126708387/
+129211110,"Bilocale via Fratelli Gualandi 13, Monte Mario - Trionfale, Roma",1200.0,55 m²,2,1,2,,41.9423,12.4215,"Trionfale, Monte Mario, Ottavia",Monte Mario - Trionfale,https://www.immobiliare.it/annunci/129211110/
+133891800,"Trilocale via Bilbao, Torrino, Roma",1600.0,107 m²,3,2,"S, 3",True,41.8196,12.4545,"Eur, Torrino, Tintoretto",Torrino,https://www.immobiliare.it/annunci/133891800/
+129644682,"Trilocale via Tuscolana, 979, Cinecittà, Roma",1500.0,70 m²,3,1,1,True,41.8551,12.5659,"Cinecittà, Quadraro",Cinecittà,https://www.immobiliare.it/annunci/129644682/
+117385873,"Monolocale via Alberto Fortis, Euclide, Roma",950.0,30 m²,1,1,1,True,41.9239,12.4783,"Parioli, Flaminio",Euclide,https://www.immobiliare.it/annunci/117385873/
+134475301,"Quadrilocale via Alexander Fleming 89, Fleming, Roma",5200.0,160 m²,4,3+,3,True,41.9387,12.4745,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Fleming,https://www.immobiliare.it/annunci/134475301/
+130914222,"Bilocale via Egidio Tosato 6, Romanina, Roma",850.0,57 m²,2,1,2,True,41.8426,12.6119,"Anagnina, Romanina, Tor Vergata",Romanina,https://www.immobiliare.it/annunci/130914222/
+134599975,"Bilocale via del Porto Fluviale, Ostiense, Roma",1250.0,70 m²,2,1,3,True,41.8724,12.4768,"Garbatella, Navigatori, Ostiense",Ostiense,https://www.immobiliare.it/annunci/134599975/
+133900595,"Quadrilocale via Edoardo Amaldi, Fonte Laurentina, Roma",1100.0,100 m²,4,2,3,True,41.7936,12.4837,"Castel di Leva, Vallerano, Fonte Laurentina",Fonte Laurentina,https://www.immobiliare.it/annunci/133900595/
+134467399,"Quadrilocale via Flaminia 79, Flaminio, Roma",2400.0,130 m²,4,2,2,True,41.9138,12.4748,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/134467399/
+132379372,"Appartamento via Riccardo Zandonai ,, Vigna Clara - Vigna Stelluti, Roma",3100.0,144 m²,5,2,2,True,41.9484,12.4584,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Vigna Clara - Vigna Stelluti,https://www.immobiliare.it/annunci/132379372/
+134606107,"Trilocale via Antonio Panizzi 75, Ottavia, Roma",900.0,90 m²,3,1,T,,41.9576,12.3996,"Trionfale, Monte Mario, Ottavia",Ottavia,https://www.immobiliare.it/annunci/134606107/
+88686467,"Trilocale via Marcello II, Gregorio VII - Piccolomini, Roma",1500.0,105 m²,3,2,3,True,41.8957,12.4375,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/88686467/
+82624721,"Quadrilocale via del Boschetto, Monti, Roma",3300.0,160 m²,4,2,3,True,41.8968,12.4906,Centro Storico,Monti,https://www.immobiliare.it/annunci/82624721/
+133694300,"Bilocale via Antonio Maria Lorgna 38, Fonte Meravigliosa, Roma",890.0,48 m²,2,1,1,True,41.8241,12.5054,"Cecchignola, Fonte Meravigliosa",Fonte Meravigliosa,https://www.immobiliare.it/annunci/133694300/
+134512233,"Bilocale via del Poggio di Acilia, Acilia, Roma",900.0,50 m²,2,1,4,True,41.7883,12.3624,"Acilia, Casal Bernocchi, Centro Giano, Dragona, Malafede, Vitinia",Acilia,https://www.immobiliare.it/annunci/134512233/
+105766103,"Trilocale piazza Attilio Friggeri, Balduina, Roma",1700.0,79 m²,3,2,2,True,41.917,12.4405,"Balduina, Medaglie d'Oro",Balduina,https://www.immobiliare.it/annunci/105766103/
+134506387,"Bilocale via Gerolamo Cardano, 142, Marconi, Roma",1050.0,66 m²,2,1,4,True,41.8627,12.4651,"Marconi, San Paolo",Marconi,https://www.immobiliare.it/annunci/134506387/
+134525473,"Bilocale via Mario Rapisardi, Talenti - Monte Sacro, Roma",1000.0,55 m²,2,1,T,True,41.9464,12.5584,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/134525473/
+134562679,"Appartamento via della Camilluccia 741, Camilluccia - Farnesina, Roma",2500.0,300 m²,5,3,T,True,41.9494,12.4588,"Camilluccia, Cortina d'Ampezzo",Camilluccia - Farnesina,https://www.immobiliare.it/annunci/134562679/
+132340920,"Monolocale via Domenico Oliva 19, Talenti - Monte Sacro, Roma",850.0,52 m²,1,1,S,True,41.949,12.547,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/132340920/
+130662742,"Trilocale via di Santa Croce in Gerusalemme, Esquilino, Roma",1700.0,90 m²,3,1,1,,41.8904,12.5118,"Termini, Repubblica",Esquilino,https://www.immobiliare.it/annunci/130662742/
+126240607,"Appartamento piazzale Flaminio 5, Flaminio, Roma",12000.0,295 m²,5+,3+,T,,41.912,12.4752,"Parioli, Flaminio",Flaminio,https://www.immobiliare.it/annunci/126240607/
+133147238,"Monolocale Borgo Vittorio, Borgo, Roma",1500.0,50 m²,1,1,2,True,41.9042,12.4603,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Borgo,https://www.immobiliare.it/annunci/133147238/
+89156363,"Bilocale Clivo di Monte del Gallo, Gregorio VII - Piccolomini, Roma",1250.0,45 m²,2,1,T,True,41.8971,12.4526,"Gregorio VII, Baldo degli Ubaldi",Gregorio VII - Piccolomini,https://www.immobiliare.it/annunci/89156363/
+124052927,"Bilocale via Pablo Neruda, Ardeatino - Montagnola, Roma",1500.0,55 m²,2,1,3,True,41.8403,12.4973,"Appia Pignatelli, Ardeatino, Montagnola",Ardeatino - Montagnola,https://www.immobiliare.it/annunci/124052927/
+134414813,"Bilocale viale delle Milizie, Prati, Roma",1500.0,68 m²,2,1,1,True,41.9108,12.4565,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/134414813/
+133108006,"Monolocale via Feliciano Scarpellini, Euclide, Roma",950.0,40 m²,1,1,2,True,41.9235,12.4782,"Parioli, Flaminio",Euclide,https://www.immobiliare.it/annunci/133108006/
+130487832,"Monolocale largo Generale Gonzaga del Vodice, Mazzini - Delle Vittorie, Roma",1600.0,27 m²,1,1,9,True,41.9201,12.4631,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Mazzini - Delle Vittorie,https://www.immobiliare.it/annunci/130487832/
+133541690,"Trilocale via Cola di Rienzo, Prati, Roma",2200.0,95 m²,3,1,2,True,41.9078,12.4646,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/133541690/
+134631583,"Quadrilocale via Cairòli, Esquilino, Roma",4300.0,100 m²,4,3+,3,,41.8939,12.5074,"Termini, Repubblica",Esquilino,https://www.immobiliare.it/annunci/134631583/
+130329580,"Bilocale via Teresa De Gubernatis Mannucci 15, Monte Mario - Trionfale, Roma",1200.0,50 m²,2,1,T,True,41.9392,12.427,"Trionfale, Monte Mario, Ottavia",Monte Mario - Trionfale,https://www.immobiliare.it/annunci/130329580/
+92248922,"Appartamento via Tomba di Nerone, Tomba di Nerone, Roma",6000.0,305 m²,5+,3+,1,True,41.9645,12.4419,"Cassia, San Godenzo, Grottarossa",Tomba di Nerone,https://www.immobiliare.it/annunci/92248922/
+133557358,"Quadrilocale via Bolsena, Ponte Milvio, Roma",3400.0,160 m²,4,3,T,True,41.9386,12.4672,"Corso Francia, Vigna Clara, Fleming, Ponte Milvio",Ponte Milvio,https://www.immobiliare.it/annunci/133557358/
+133470528,"Bilocale via Cesarò, Borghesiana, Roma",650.0,55 m²,2,1,R,,41.8619,12.6666,"Borghesiana, Finocchio, Rocca Cencia",Borghesiana,https://www.immobiliare.it/annunci/133470528/
+134633601,"Quadrilocale via di San Giovanni in Laterano, Colosseo - Fori Imperiali, Roma",2800.0,121 m²,4,3,4,True,41.8886,12.4991,Centro Storico,Colosseo - Fori Imperiali,https://www.immobiliare.it/annunci/134633601/
+129170064,"Appartamento salita di San Nicola da Tolentino, Barberini, Roma",2950.0,140 m²,5,2,1,True,41.9039,12.4923,Centro Storico,Barberini,https://www.immobiliare.it/annunci/129170064/
+121940648,"Trilocale via dei Banchi Vecchi, Via Giulia, Roma",4500.0,91 m²,3,2,2,,41.8974,12.4679,Centro Storico,Via Giulia,https://www.immobiliare.it/annunci/121940648/
+130118612,"Trilocale via Vincenzo Monamì, Borghesiana, Roma",850.0,73 m²,3,1,3,True,41.866,12.6469,"Borghesiana, Finocchio, Rocca Cencia",Borghesiana,https://www.immobiliare.it/annunci/130118612/
+117452637,"Bilocale via Margutta 100, Piazza del Popolo, Roma",4700.0,71 m²,2,2,2,True,41.9092,12.4789,Centro Storico,Piazza del Popolo,https://www.immobiliare.it/annunci/117452637/
+91646602,"Trilocale viale Regina Margherita 253, Policlinico, Roma",2700.0,147 m²,3,2,5,True,41.9117,12.5085,"Bologna, Policlinico",Policlinico,https://www.immobiliare.it/annunci/91646602/
+134720515,"Trilocale via 20 Settembre, Centro Storico, Roma",1500.0,50 m²,3,1,4,True,41.9071,12.4943,Centro Storico,,https://www.immobiliare.it/annunci/134720515/
+132860432,"Bilocale corso Trieste, Trieste - Coppedè, Roma",1550.0,54 m²,2,1,S,True,41.9196,12.5081,"Salario, Trieste",Trieste - Coppedè,https://www.immobiliare.it/annunci/132860432/
+117409139,"Trilocale viale Tito Livio 145, Medaglie d'Oro, Roma",1800.0,101 m²,3,2,4,True,41.9193,12.4441,"Balduina, Medaglie d'Oro",Medaglie d'Oro,https://www.immobiliare.it/annunci/117409139/
+134608909,"Monolocale via Montefalco 15, Furio Camillo, Roma",900.0,40 m²,1,1,1,True,41.8807,12.5283,"Appio Latino, Colli Albani",Furio Camillo,https://www.immobiliare.it/annunci/134608909/
+133146608,"Bilocale via Leon Pancaldo 26, Navigatori, Roma",1200.0,60 m²,2,1,1,True,41.8603,12.5009,"Garbatella, Navigatori, Ostiense",Navigatori,https://www.immobiliare.it/annunci/133146608/
+128305264,"Bilocale piazza Lapo Gianni, Talenti - Monte Sacro, Roma",1200.0,85 m²,2,1,2,True,41.9389,12.5444,"Talenti, Monte Sacro, Nuovo Salario",Talenti - Monte Sacro,https://www.immobiliare.it/annunci/128305264/
+134938953,"Appartamento Campo De' Fiori, Campo de' Fiori, Roma",12000.0,160 m²,5+,2,1,,41.8955,12.472,Centro Storico,Campo de' Fiori,https://www.immobiliare.it/annunci/134938953/
+134824831,"Trilocale Borgo Vittorio, Borgo, Roma",1980.0,87 m²,3,1,2,True,41.9043,12.4603,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Borgo,https://www.immobiliare.it/annunci/134824831/
+123228067,"Trilocale via Padre Campana, Casal Palocco, Roma",1300.0,110 m²,3,2,T,,41.7619,12.36,"Axa, Casal Palocco, Infernetto",Casal Palocco,https://www.immobiliare.it/annunci/123228067/
+134463217,"Bilocale via della Magliana, 120, Magliana, Roma",930.0,50 m²,2,1,T,True,41.8546,12.4582,"Magliana, Trullo, Parco de' Medici",Magliana,https://www.immobiliare.it/annunci/134463217/
+133727902,"Bilocale via dei Sabelli 181, San Lorenzo, Roma",1850.0,85 m²,2,1,1,True,41.899,12.519,"Pigneto, San Lorenzo, Casal Bertone",San Lorenzo,https://www.immobiliare.it/annunci/133727902/
+133499648,"Bilocale via Marmorata 169, Testaccio, Roma",1500.0,62 m²,2,1,1,,41.8821,12.4766,"Testaccio, Trastevere",Testaccio,https://www.immobiliare.it/annunci/133499648/
+113722069,"Trilocale via Manfredi Azzarita, Cassia - San Godenzo, Roma",1850.0,125 m²,3,2,T,True,41.9623,12.4467,"Cassia, San Godenzo, Grottarossa",Cassia - San Godenzo,https://www.immobiliare.it/annunci/113722069/
+134607027,"Monolocale via Giarabub 5, Africano - Villa Chigi, Roma",1000.0,25 m²,1,1,1,True,41.9302,12.5214,"Salario, Trieste",Africano - Villa Chigi,https://www.immobiliare.it/annunci/134607027/
+134338509,"Appartamento via acherusio 16, Africano - Villa Chigi, Roma",2700.0,155 m²,5+,2,2,True,41.927,12.5127,"Salario, Trieste",Africano - Villa Chigi,https://www.immobiliare.it/annunci/134338509/
+125604437,"Bilocale via in Arcione 70, Barberini, Roma",5000.0,60 m²,2,1,3,,41.9022,12.4861,Centro Storico,Barberini,https://www.immobiliare.it/annunci/125604437/
+133334386,"Quadrilocale via Cassia 531, Cassia - San Godenzo, Roma",5000.0,205 m²,4,3,4,True,41.9601,12.4522,"Cassia, San Godenzo, Grottarossa",Cassia - San Godenzo,https://www.immobiliare.it/annunci/133334386/
+133831170,"Bilocale via in Arcione, Barberini, Roma",1900.0,65 m²,2,1,2,True,41.9018,12.4855,Centro Storico,Barberini,https://www.immobiliare.it/annunci/133831170/
+131527054,"Trilocale piazza Camillo Benso di Cavour, Prati, Roma",2300.0,100 m²,3,2,3,True,41.9057,12.4694,"Prati, Borgo, Mazzini, Delle Vittorie, Degli Eroi",Prati,https://www.immobiliare.it/annunci/131527054/
+134564001,"Bilocale via Homs 20, Africano - Villa Chigi, Roma",1100.0,50 m²,2,1,R,,41.929,12.5223,"Salario, Trieste",Africano - Villa Chigi,https://www.immobiliare.it/annunci/134564001/
