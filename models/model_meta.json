@@ -1,0 +1,52 @@
+{
+  "spatial_features": [
+    "dist_to_center_m",
+    "dist_nearest_monuments_m",
+    "dist_nearest_metro_m",
+    "dist_nearest_parks_m",
+    "monuments_within_500m",
+    "food_nightlife_within_500m",
+    "supermarkets_within_500m",
+    "public_transit_within_500m"
+  ],
+  "st_features": [
+    "accommodates",
+    "bedrooms",
+    "minimum_nights",
+    "number_of_reviews",
+    "dist_to_center_m",
+    "dist_nearest_monuments_m",
+    "dist_nearest_metro_m",
+    "dist_nearest_parks_m",
+    "monuments_within_500m",
+    "food_nightlife_within_500m",
+    "supermarkets_within_500m",
+    "public_transit_within_500m"
+  ],
+  "lt_features": [
+    "surface_sqm",
+    "rooms",
+    "bathrooms",
+    "has_elevator",
+    "dist_to_center_m",
+    "dist_nearest_monuments_m",
+    "dist_nearest_metro_m",
+    "dist_nearest_parks_m",
+    "monuments_within_500m",
+    "food_nightlife_within_500m",
+    "supermarkets_within_500m",
+    "public_transit_within_500m"
+  ],
+  "st_defaults": {
+    "accommodates": 4.0,
+    "bedrooms": 1.0,
+    "minimum_nights": 2.0,
+    "number_of_reviews": 37.0
+  },
+  "lt_defaults": {
+    "surface_sqm": 85.0,
+    "rooms": 3.0,
+    "bathrooms": 1.0,
+    "has_elevator": 1.0
+  }
+}
