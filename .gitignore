@@ -1,1 +1,8 @@
-osm_cache
+# Cache and Python artifacts
+osm_cache/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# Keep raw scraped files private and out of Git
+data/raw/
