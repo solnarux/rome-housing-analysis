@@ -8,5 +8,5 @@ pyproj>=3.6.0
 pyarrow>=17.0.0
 pandas>=2.2.0
 numpy>=1.26.0
-scikit-learn==X.Y.Z
+scikit-learn==1.8.0
 joblib>=1.4.0
